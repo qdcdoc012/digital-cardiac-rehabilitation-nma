@@ -47,3 +47,6 @@ Run each command from the directory in the first column. PDF or PNG output is cr
 | `sens` | `python plots.py` | Supplementary sensitivity plots |
 
 Figure 1 is the study-selection diagram. Its counts are documented in the review and Appendix 1. This repository starts from the extracted study-level data.
+## Code license
+
+The MIT License in [LICENSE](LICENSE) applies to the Python and C++ source code in this repository.
