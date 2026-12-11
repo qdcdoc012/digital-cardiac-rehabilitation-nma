@@ -1,0 +1,111 @@
+﻿panel,trial,year,months,uc_mean,uc_unit,visit,measure,source,age,female,demo_source,demo_note,MI,PCI,SC,population
+A,N01,2018,18.0,,EQ-VAS,18月,MacNew Physical,https://www.revalidatie.nl/wp-content/uploads/2022/08/n.terhoeve_proefschrift-hr.pdf,57.2,18.9,https://doi.org/10.1177/0269215519842216,Analysis cohort of 740,0,0,1,ACS
+A,N02,2007,9.0,,EQ-VAS,9月,MacNew总分,https://doi.org/10.1016/j.ijcard.2006.11.018,62,19,"Table 1, Dalal (CHARMS) 2007[29]",Trial cohort,1,0,0,MI
+A,N04,2013,2.759753593429158,,EQ-VAS,12周,20项生活质量问卷,https://doi.org/10.3346/jkms.2013.28.4.564,56.1,20,https://doi.org/10.3346/jkms.2013.28.4.564,"Table 1 means, 55 participants",0,1,0,ACS after PCI
+A,N05,2025,3.0,,EQ-VAS,3月,EQ-5D-5L效用,https://doi.org/10.1093/ehjdh/ztaf036,60,14,https://doi.org/10.1093/ehjdh/ztaf036,Enrolled cohort,0,0,0,ACS
+A,N06,2022,12.0,,EQ-VAS,12月,SF-12 PCS,https://doi.org/10.1161/CIRCULATIONAHA.121.056161,58,21,https://doi.org/10.1161/CIRCULATIONAHA.121.056161,Randomised cohort,0,0,0,ACS
+A,N07,2007,6.0,,EQ-VAS,6月,SF-36 PCS,https://doi.org/10.1097/HJR.0b013e32801da123,60.1,19.1,https://doi.org/10.1097/HJR.0b013e32801da123,"Both groups, 288 participants",1,0,0,MI
+A,N08,2013,6.0,,EQ-VAS,6月,SF-36 Physical component summary,https://doi.org/10.1007/s12529-012-9250-5,61,25.3,https://kclpure.kcl.ac.uk/ws/files/52382677/The_effectiveness_and_experience_GUO_Accepted_13May2016_GREEN_AAM.pdf#page=41,"Secondary source, 430 participants",1,0,0,MI
+A,N09,2008,8.0,,EQ-VAS,8月,EQ-5D效用指数,https://doi.org/10.1007/s11606-008-0710-1,59.7,,https://doi.org/10.1007/s11606-008-0710-1,"Sex labels require confirmation, so the percentage is omitted",0,0,0,ACS
+A,N10,2023,6.0,,EQ-VAS,6月,MacNew 总分,https://doi.org/10.3390/life13102015,,35,https://doi.org/10.3390/life13102015,Median age,1,0,0,MI
+A,N11,2023,12.0,,EQ-VAS,访视2（约12月）,SF-36 Physical functioning,https://doi.org/10.1007/s10557-022-07331-1,56.3,15.2,https://doi.org/10.1007/s10557-022-07331-1,"Baseline table, 676 participants",0,0,0,ACS
+A,N12,2020,2.759753593429158,,EQ-VAS,12周,MIDAS 身体活动,https://doi.org/10.1111/scs.12793,57.8,17.7,https://doi.org/10.1111/scs.12793,"Table 1, 62 participants",1,0,0,MI
+A,N13,2025,1.379876796714579,,EQ-VAS,干预结束后3周（约第6周）,生活质量指数,https://link.springer.com/article/10.1186/s12872-025-05060-5,55.4,60.9,https://doi.org/10.1186/s12872-025-05060-5,"Both groups, 64 participants",0,0,0,ACS
+A,N14,2026,6.0,,EQ-VAS,6月,MIDAS 总分,https://doi.org/10.1097/CIN.0000000000001593,52.9,21.3,https://doi.org/10.1097/CIN.0000000000001593,"Both arms, 61 participants",1,0,0,MI
+A,N15,2021,3.0,,EQ-VAS,3月,SF-36 原报综合分,https://doi.org/10.1155/2021/5034269,56.3,18,https://doi.org/10.1155/2021/5034269,"Both arms, 100 participants",1,1,0,MI after PCI
+A,N19,2020,1.839835728952772,,EQ-VAS,8周,SF-12 PCS,https://pmc.ncbi.nlm.nih.gov/articles/PMC7235608/,58.1,58.5,https://doi.org/10.1016/j.invent.2020.100324,Baseline cohort of 53,0,0,0,ACS with anxiety or depression symptoms
+A,N20,2021,1.971252566735113,,EQ-VAS,60天,EQ-5D-5L指数,https://doi.org/10.2196/24530,60,26.7,https://doi.org/10.2196/24530,Baseline cohort of 75,0,0,0,ACS
+A,N21,2015,12.0,,EQ-VAS,12月,EQ-VAS,https://doi.org/10.1007/s10198-014-0623-3,75.4,38,https://doi.org/10.1186/1471-2318-13-115,"KORINNA baseline cohort of 329 (Meisinger and colleagues, 2013)",1,0,0,"MI, age ≥65 yr"
+A,N22,2020,12.0,,EQ-VAS,12月,Seattle Angina Questionnaire-7,https://www.bmj.com/content/369/bmj.m1731,66,29,https://doi.org/10.1136/bmj.m1731,All three randomised arms,1,0,0,MI
+A,N23,2019,12.0,77.1,EQ-VAS,12月,EQ-5D-5L VAS,https://doi.org/10.1177/2047487318781109,56.5,18.5,https://doi.org/10.1177/2047487318781109,Analysis cohort of 281,1,0,0,MI
+A,N24,2017,3.0,,EQ-VAS,3月,SF-12原报平均分,https://www.scienceopen.com/hosted-document?doi=10.15212%2FCVIA.2017.0004,56.9,18.8,"Table 1, Ding 2017[33]",Trial cohort,0,0,0,ACS
+A,N25,2026,18.0,54.15,EQ-VAS,18月,EQ-VAS,https://doi.org/10.3389/fcvm.2026.1700557,69.1,60,https://doi.org/10.3389/fcvm.2026.1700557,"Both arms, 200 participants",0,0,0,ACS with depressive symptoms
+A,N29,2024,6.0,,EQ-VAS,6月,15D指数,https://doi.org/10.3389/fphys.2024.1319907,63,25,https://doi.org/10.3389/fphys.2024.1319907,Analysis cohort of 47,0,1,0,ACS after PCI
+A,N30,2025,12.0,,EQ-VAS,12月,SF-36 GH,https://doi.org/10.1016/j.ijnss.2025.02.010,59.1,33.6,https://doi.org/10.1016/j.ijnss.2025.02.010,Weighted across 110 participants,1,1,0,MI after PCI
+A,N31,2023,2.759753593429158,,EQ-VAS,12周,MIDAS 身体活动,https://doi.org/10.31083/j.rcm2401031,67.7,29.6,https://doi.org/10.31083/j.rcm2401031,Analysis cohort of 115,1,0,0,MI with diabetes
+A,N32,2021,0.919917864476386,,EQ-VAS,4周,生活质量 躯体,https://storage.imrpress.com/imr/journal/HSF/article/518371/1752874222097.pdf,42.4,43.5,"Table 1, Weng 2021[89]",Trial cohort,1,1,0,MI after PCI
+A,N33,2018,3.0,,EQ-VAS,3月,MIDAS 总分,https://doi.org/10.29271/jcpsp.2018.12.953,54.1,20,https://doi.org/10.29271/jcpsp.2018.12.953,"Both arms, 120 participants",1,0,0,First MI
+A,N34,2023,2.759753593429158,,EQ-VAS,12周,MacNew Global,https://doi.org/10.1177/17449871231163983,53.8,16.7,https://doi.org/10.1177/17449871231163983,Twelve participants,1,0,0,MI
+A,N35,2021,3.0,,EQ-VAS,3月,CQQC总分,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,57.1,35.5,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,"Both arms, 76 participants",1,1,0,MI after PCI
+A,N36,2025,2.759753593429158,,EQ-VAS,12周,SF-36 PCS,https://pmc.ncbi.nlm.nih.gov/articles/PMC12310327/,52.8,14.5,https://doi.org/10.1155/crp/7778063,Analysis cohort of 62,1,1,0,MI after PCI
+A,N37,2026,6.0,,EQ-VAS,6月,WHOQOL-BREF Physical,https://doi.org/10.1186/s41043-026-01326-6,57.9,20.4,https://doi.org/10.1186/s41043-026-01326-6,"Both arms, 314 participants",1,1,0,MI after PCI
+A,N38,2026,3.0,,EQ-VAS,3月,原报 QOL score,https://doi.org/10.48305/arya.2025.45561.3089,59.6,50,https://doi.org/10.48305/arya.2025.45561.3089,Analysis cohort of 76,0,0,0,ACS
+A,N39,2015,1.0,,EQ-VAS,约1月,SF-36 GH,https://doi.org/10.4103/1735-9066.164504,,46,"Table 1, Khalife-Zadeh 2015[52]",Sex only,0,0,0,ACS
+A,N40,2022,3.0,,EQ-VAS,3月,Quality of life,https://doi.org/10.4103/jehp.jehp_588_21,54.6,22.5,https://doi.org/10.4103/jehp.jehp_588_21,"Both arms, 80 participants",1,0,0,MI
+A,N42,2017,1.839835728952772,,EQ-VAS,8周,MacNew原报总分,https://brieflands.com/journals/msnj/articles/81138,,56.7,"Table 1, Kerman Saravi 2017[51]",Sex only,1,0,0,MI
+A,N43,2025,2.0,,EQ-VAS,2月,心脏生活质量原报分,https://doi.org/10.1186/s12912-025-02710-z,60.6,71.4,https://doi.org/10.1186/s12912-025-02710-z,Sex from narrative results,0,1,0,ACS after PCI
+A,N44,2016,6.0,78.2,EQ-VAS,6月,EQ-VAS,https://doi.org/10.1016/j.ahj.2016.05.005,58,19,https://doi.org/10.1016/j.ahj.2016.05.005,Reported trial population,1,0,0,MI
+A,N45,2015,2.0,,EQ-VAS,2月,MacNew躯体,https://e-journal.gr/en/english-the-effects-of-educational-programs-and-telephone-follow-up-on-the-quality-of-life-qol-and-life-satisfaction-in-patients-with-acute-coronary-syndrome-in-coronary-care-unit-ccu-and-post/,54.7,55,https://e-journal.gr/en/english-the-effects-of-educational-programs-and-telephone-follow-up-on-the-quality-of-life-qol-and-life-satisfaction-in-patients-with-acute-coronary-syndrome-in-coronary-care-unit-ccu-and-post/,Arms A and B only,0,0,0,ACS
+A,R04492,2021,1.839835728952772,,EQ-VAS,8周,EQ-5D 原报健康分,https://doi.org/10.1097/mca.0000000000000938,56.5,15.5,https://doi.org/10.1097/mca.0000000000000938,Participants completing follow-up,0,0,0,ACS
+A,R04602,2022,10.0,81.57464,EQ-VAS,10月,EQ-VAS,https://doi.org/10.1002/clc.23757,56.2,8.5,https://doi.org/10.1002/clc.23757,"Baseline table, 59 participants",0,0,0,Low-risk ACS
+A,R04678,2022,5.519507186858316,,EQ-VAS,24周,MacNew Global,https://pmc.ncbi.nlm.nih.gov/articles/PMC9002449/,52.7,21.3,https://doi.org/10.12669/pjms.38.3.4724,"MCard companion report baseline table, 160 participants",0,0,0,ACS
+A,R04696,2023,3.0,79.1,EQ-VAS,3月,EQ-VAS,https://www.jstage.jst.go.jp/article/tjem/261/2/261_2023.J064/_pdf/-char/en,63.4,27.2,"Table 1, Gu 2023[40]",Trial cohort,0,1,0,ACS after PCI
+A,R04717,2012,12.0,,EQ-VAS,12月,MacNew 总分,https://doi.org/10.1177/1741826711422988,56.4,15.7,https://doi.org/10.1177/1741826711422988,"Baseline table, 223 participants",0,0,0,"ACS, no centre-based CR"
+A,R04775,2014,6.0,,EQ-VAS,6月,SF-12 PCS,https://doi.org/10.1007/s12160-014-9592-0,60,24.8,https://doi.org/10.1177/2047487314547655,Reported trial population,0,0,0,ACS with low mood
+A,R05068,2014,1.379876796714579,,EQ-VAS,6周,EQ-5D指数,https://doi.org/10.1136/heartjnl-2014-305783,55.6,16.5,https://doi.org/10.1136/heartjnl-2014-305783,"Randomised arms, approximately",1,0,0,MI
+A,R05450,2026,6.0,,EQ-VAS,6月,EQ-5D效用指数,https://doi.org/10.1093/ehjopen/oeag142,57.6,13.2,https://doi.org/10.1093/ehjopen/oeag142,Reported trial population,0,0,0,ACS
+A,R05582,2024,3.0,,EQ-VAS,首期3月,KCCQ,https://doi.org/10.1016/j.mcpdig.2024.06.001,51.4,9.8,https://doi.org/10.1016/j.mcpdig.2024.06.001,First-period groups,1,0,0,MI
+A,R05724,2024,1.379876796714579,,EQ-VAS,6周,EQ-5D-5L原报分,https://doi.org/10.3390/life14091122,57,6.3,https://doi.org/10.3390/life14091122,All 48 enrolled participants,1,0,0,MI
+A,R05889,2024,3.0,,EQ-VAS,3月,SF-12 PCS,https://doi.org/10.1136/gpsych-2023-101434,59.1,14.2,https://doi.org/10.1136/gpsych-2023-101434,Analysis cohort of 148,1,0,0,MI in intensive care
+A,X02,2012,12.0,,EQ-VAS,12月,QLI 总分,https://doi.org/10.1016/j.cjca.2011.09.020,59,22,"Table 1, Houle 2012[46,47]",Trial cohort,0,0,0,ACS
+A,X03,2022,6.0,,EQ-VAS,6月,生活质量原报分,https://doi.org/10.1155/2022/4634769,55.5,35,https://doi.org/10.1155/2022/4634769,"Both groups, 80 participants",1,1,0,MI after PCI
+A,X04,2025,,,EQ-VAS,干预后,SF-36原报 总体健康,https://doi.org/10.1097/MD.0000000000042778,72.9,45.0,"Table 1, Fu 2025[39]",Trial cohort,0,1,0,PCI
+A,X05,2026,3.0,,EQ-VAS,3月,MLHFQ,https://doi.org/10.1186/s13019-026-04432-y,52.3,40.7,"Table 1, Xia 2026[93]",Trial cohort,1,1,0,MI after PCI
+B,N01,2018,18.0,,MET-min/week,18月,MVPA占佩戴时间 (%),https://www.revalidatie.nl/wp-content/uploads/2022/08/n.terhoeve_proefschrift-hr.pdf,57.2,18.9,https://doi.org/10.1177/0269215519842216,Analysis cohort of 740,0,0,1,ACS
+B,N05,2025,3.0,4508,MET-min/week,3月,IPAQ MET·min/周,https://doi.org/10.1093/ehjdh/ztaf036,60,14,https://doi.org/10.1093/ehjdh/ztaf036,Enrolled cohort,0,0,0,ACS
+B,N06,2022,12.0,3246.9,MET-min/week,12月,活动量 MET·min/周,https://doi.org/10.1161/CIRCULATIONAHA.121.056161,58,21,https://doi.org/10.1161/CIRCULATIONAHA.121.056161,Randomised cohort,0,0,0,ACS
+B,N08,2013,6.0,,MET-min/week,6月,活动 Minutes/week,https://doi.org/10.1007/s12529-012-9250-5,61,25.3,https://kclpure.kcl.ac.uk/ws/files/52382677/The_effectiveness_and_experience_GUO_Accepted_13May2016_GREEN_AAM.pdf#page=41,"Secondary source, 430 participants",1,0,0,MI
+B,N17,2017,12.0,,MET-min/week,12月全程,运动小时/月,https://mhealth.jmir.org/2017/8/e110/,64,48,https://doi.org/10.2196/mhealth.7144,Exercise trial only,1,0,1,MI
+B,N18,2008,12.0,,MET-min/week,12月,自报活动量，原文 METS/kg/min,https://doi.org/10.1136/hrt.2008.150870,64.0,25.7,"Table 1, Redfern (CHOICE) 2008–09[74,75,76]",Trial cohort,0,0,0,ACS
+B,N19,2020,1.839835728952772,,MET-min/week,8周,GLTEQ,https://pmc.ncbi.nlm.nih.gov/articles/PMC7235608/,58.1,58.5,https://doi.org/10.1016/j.invent.2020.100324,Baseline cohort of 53,0,0,0,ACS with anxiety or depression symptoms
+B,N23,2019,12.0,,MET-min/week,12月,IPAQ 闲暇中高强度活动,https://doi.org/10.1177/2047487318781109,56.5,18.5,https://doi.org/10.1177/2047487318781109,Analysis cohort of 281,1,0,0,MI
+B,N26,2014,2.759753593429158,,MET-min/week,12周,体力活动评分,https://doi.org/10.1016/j.ijnurstu.2013.10.011,64.3,24.5,"Table 1, Yan 2014[96,97]",102 analysed participants,1,0,0,First MI
+B,N27,2021,3.0,,MET-min/week,起始后3月,生活方式量表活动域,https://doi.org/10.4103/jehp.jehp_1457_20,56.4,39.6,https://doi.org/10.4103/jehp.jehp_1457_20,"Both arms, 91 participants",0,0,0,ACS
+B,N28,2022,6.0,,MET-min/week,6月,中等强度活动 分钟/周,https://doi.org/10.36660/ijcs.20200378,,25.6,https://doi.org/10.36660/ijcs.20200378,Median age from baseline table,0,0,0,ACS
+B,N29,2024,6.0,,MET-min/week,6月全程,有氧训练次数/周,https://doi.org/10.3389/fphys.2024.1319907,63,25,https://doi.org/10.3389/fphys.2024.1319907,Analysis cohort of 47,0,1,0,ACS after PCI
+B,N35,2021,3.0,,MET-min/week,3月,Freiburg问卷 MET,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,57.1,35.5,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,"Both arms, 76 participants",1,1,0,MI after PCI
+B,N44,2016,6.0,,MET-min/week,6月,每周运动时长 (分钟/周),https://doi.org/10.1016/j.ahj.2016.05.005,58,19,https://doi.org/10.1016/j.ahj.2016.05.005,Reported trial population,1,0,0,MI
+B,R04602,2022,10.0,2972.5807,MET-min/week,10月,IPAQ MET·min/周,https://doi.org/10.1002/clc.23757,56.2,8.5,https://doi.org/10.1002/clc.23757,"Baseline table, 59 participants",0,0,0,Low-risk ACS
+B,R04678,2021,5.519507186858316,925.64,MET-min/week,24周,MET·min/周,https://doi.org/10.29271/jcpsp.2021.10.1148,52.7,21.3,https://doi.org/10.12669/pjms.38.3.4724,"MCard companion report baseline table, 160 participants",0,0,0,ACS
+B,R04717,2012,12.0,,MET-min/week,12月,步数，步/日,https://doi.org/10.1177/1741826711422988,56.4,15.7,https://doi.org/10.1177/1741826711422988,"Baseline table, 223 participants",0,0,0,"ACS, no centre-based CR"
+B,R04960,2012,12.0,,MET-min/week,12月,计步器7日距离,https://doi.org/10.1177/1741826711400519,60.5,27,https://doi.org/10.1177/1741826711400519,"Baseline table, 141 participants",0,0,0,"ACS, no centre-based CR"
+B,R05005,2022,5,,MET-min/week,4–6月,活动≥30分钟的天数（天/周）,https://doi.org/10.2196/25224,60.4,19.5,https://doi.org/10.2196/25224,"Baseline table, 149 participants",1,0,0,MI
+B,R05490,2025,6.0,1511.034,MET-min/week,文称6月,IPAQ MET·min/周,https://doi.org/10.1186/s13102-025-01492-w,58.4,15.9,"Table 1, Fallah 2025/26[37]",Trial cohort,1,0,0,MI
+B,R05649,2024,5.519507186858316,,MET-min/week,24周,步/天,https://doi.org/10.3389/fcvm.2024.1410616,53.8,27,https://doi.org/10.3389/fcvm.2024.1410616,Trial cohort,1,0,0,MI
+B,X02,2012,12.0,,MET-min/week,12月,每日步数,https://doi.org/10.1016/j.pec.2011.03.018,59,22,"Table 1, Houle 2012[46,47]",Trial cohort,0,0,0,ACS
+C,IR1,2019,1.839835728952772,8.61,MET,8周,运动代谢当量 MET,https://doi.org/10.15171/ijbsm.2019.15,51.8,50,https://doi.org/10.15171/ijbsm.2019.15,Four equally sized sex-by-treatment groups,1,0,0,MI
+C,N03,1984,5.979466119096509,7.87264151,MET,26周,运动能力 (MET),https://doi.org/10.1161/01.CIR.70.4.645,52,0,https://doi.org/10.1161/01.CIR.70.4.645,All 198 participants across original arms,1,0,0,MI
+C,N04,2013,2.759753593429158,8.5,MET,12周,运动能力 (MET),https://doi.org/10.3346/jkms.2013.28.4.564,56.1,20,https://doi.org/10.3346/jkms.2013.28.4.564,"Table 1 means, 55 participants",0,1,0,ACS after PCI
+C,N16,1994,6.0,8.4,MET,6月,运动能力 (MET),https://doi.org/10.7326/0003-4819-120-9-199405010-00001,57,21.2,https://doi.org/10.1002/14651858.CD001800.pub4,"Secondary source, 585 participants (Dibben and colleagues, 2021)",1,0,0,MI
+C,N17,2017,12.0,6.2,MET,12月,运动能力 (MET),https://mhealth.jmir.org/2017/8/e110/,64,48,https://doi.org/10.2196/mhealth.7144,Exercise trial only,1,0,1,MI
+C,N29,2024,6.0,,MET,6月,运动能力 (MET),https://doi.org/10.3389/fphys.2024.1319907,63,25,https://doi.org/10.3389/fphys.2024.1319907,Analysis cohort of 47,0,1,0,ACS after PCI
+C,N30,2025,12.0,9.07,MET,12月,MET（原表标mL/kg/min）,https://doi.org/10.1016/j.ijnss.2025.02.010,59.1,33.6,https://doi.org/10.1016/j.ijnss.2025.02.010,Weighted across 110 participants,1,1,0,MI after PCI
+C,N36,2025,2.759753593429158,,MET,12周,运动能力 (MET),https://pmc.ncbi.nlm.nih.gov/articles/PMC12310327/,52.8,14.5,https://doi.org/10.1155/crp/7778063,Analysis cohort of 62,1,1,0,MI after PCI
+C,R04431,2023,3.0,4.15,MET,3月,运动能力 (MET),https://doi.org/10.1038/s41598-023-46175-z,66.3,52,https://doi.org/10.1038/s41598-023-46175-z,"Both arms, 50 participants",1,1,0,MI after PCI
+C,R04602,2022,10.0,6.98,MET,10月,运动能力 (MET),https://doi.org/10.1002/clc.23757,56.2,8.5,https://doi.org/10.1002/clc.23757,"Baseline table, 59 participants",0,0,0,Low-risk ACS
+C,R05450,2026,1.839835728952772,7.53,MET,8周,运动能力 (MET),https://doi.org/10.1093/ehjopen/oeag142,57.6,13.2,https://doi.org/10.1093/ehjopen/oeag142,Reported trial population,0,0,0,ACS
+C,R05724,2024,1.379876796714579,,MET,6周,运动能力 (MET),https://doi.org/10.3390/life14091122,57,6.3,https://doi.org/10.3390/life14091122,All 48 enrolled participants,1,0,0,MI
+C,X01,2024,2.759753593429158,,MET,12周,运动能力 (MET),https://doi.org/10.3389/fcvm.2023.1120665,57.1,12.4,https://doi.org/10.3389/fcvm.2023.1120665,Analysis cohort of 97,0,0,0,ACS after revascularisation
+D,N01,2018,18.0,596,m,18月,6MWD (m),https://doi.org/10.1177/0269215519842216,57.2,18.9,https://doi.org/10.1177/0269215519842216,Analysis cohort of 740,0,0,1,ACS
+D,N24,2017,3.0,522,m,3月,6MWD (m),https://www.scienceopen.com/hosted-document?doi=10.15212%2FCVIA.2017.0004,56.9,18.8,"Table 1, Ding 2017[33]",Trial cohort,0,0,0,ACS
+D,N35,2021,3.0,375.56,m,3月,6MWD (m),https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,57.1,35.5,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/,"Both arms, 76 participants",1,1,0,MI after PCI
+D,N37,2026,6.0,422.63,m,6月,6MWD (m),https://doi.org/10.1186/s41043-026-01326-6,57.9,20.4,https://doi.org/10.1186/s41043-026-01326-6,"Both arms, 314 participants",1,1,0,MI after PCI
+D,R04492,2021,1.839835728952772,,m,8周,6MWD (m),https://doi.org/10.1097/mca.0000000000000938,56.5,15.5,https://doi.org/10.1097/mca.0000000000000938,Participants completing follow-up,0,0,0,ACS
+D,R04512,2025,3.0,,m,3月,6MWD (m),https://doi.org/10.1001/jamanetworkopen.2024.53499,,,,,0,0,0,"ACS subgroup, age ≥65 yr"
+D,R04696,2023,3.0,423.1,m,3月,6MWD (m),https://www.jstage.jst.go.jp/article/tjem/261/2/261_2023.J064/_pdf/-char/en,63.4,27.2,"Table 1, Gu 2023[40]",Trial cohort,0,1,0,ACS after PCI
+D,R04776,2025,1.379876796714579,,m,6周,6MWD (m),https://doi.org/10.1093/eurjcn/zvaf053,53.3,14,https://doi.org/10.1093/eurjcn/zvaf053,Enrolled cohort,1,0,0,MI
+D,R05068,2014,1.379876796714579,584,m,6周,6MWD (m),https://doi.org/10.1136/heartjnl-2014-305783,55.6,16.5,https://doi.org/10.1136/heartjnl-2014-305783,"Randomised arms, approximately",1,0,0,MI
+D,R05582,2024,3.0,,m,首期3月,6MWD (m),https://doi.org/10.1016/j.mcpdig.2024.06.001,51.4,9.8,https://doi.org/10.1016/j.mcpdig.2024.06.001,First-period groups,1,0,0,MI
+D,X03,2022,6.0,,m,6月,6MWD (m),https://doi.org/10.1155/2022/4634769,55.5,35,https://doi.org/10.1155/2022/4634769,"Both groups, 80 participants",1,1,0,MI after PCI
+E,BES,2026,2.759753593429158,26.7,mL/kg/min,12周,VO₂peak (mL/kg/min),https://doi.org/10.1097/HCR.0000000000001017,,,,,0,0,1,CAD
+E,N36,2025,2.759753593429158,,mL/kg/min,12周,VO₂peak (mL/kg/min),https://pmc.ncbi.nlm.nih.gov/articles/PMC12310327/,52.8,14.5,https://doi.org/10.1155/crp/7778063,Analysis cohort of 62,1,1,0,MI after PCI
+E,N41,2016,3.0,15.7,mL/kg/min,3月,VO₂peak (mL/kg/min),https://doi.org/10.1016/j.kjms.2016.04.014,55.8,9.4,https://doi.org/10.1016/j.kjms.2016.04.014,"Both groups, 64 participants",0,0,0,CAD
+E,R05582,2024,3.0,,mL/kg/min,首期3月,VO₂peak (mL/kg/min),https://doi.org/10.1016/j.mcpdig.2024.06.001,51.4,9.8,https://doi.org/10.1016/j.mcpdig.2024.06.001,First-period groups,1,0,0,MI
+E,R05649,2024,5.519507186858316,29.5,mL/kg/min,24周,VO₂peak (mL/kg/min),https://doi.org/10.3389/fcvm.2024.1410616,53.8,27,https://doi.org/10.3389/fcvm.2024.1410616,Trial cohort,1,0,0,MI
+E,X01,2024,2.759753593429158,,mL/kg/min,12周,VO₂peak (mL/kg/min),https://doi.org/10.3389/fcvm.2023.1120665,57.1,12.4,https://doi.org/10.3389/fcvm.2023.1120665,Analysis cohort of 97,0,0,0,ACS after revascularisation
+F,IR1,2019,1.839835728952772,31.265,mL/kg/min,8周,最大摄氧量 VO₂max,https://doi.org/10.15171/ijbsm.2019.15,51.8,50,https://doi.org/10.15171/ijbsm.2019.15,Four equally sized sex-by-treatment groups,1,0,0,MI
+F,N30,2025,12.0,19.24,mL/kg/min,12月,VO₂max (mL/kg/min),https://doi.org/10.1016/j.ijnss.2025.02.010,59.1,33.6,https://doi.org/10.1016/j.ijnss.2025.02.010,Weighted across 110 participants,1,1,0,MI after PCI
+F,R04431,2023,3.0,16.52,mL/kg/min,3月,VO₂max (mL/kg/min),https://doi.org/10.1038/s41598-023-46175-z,66.3,52,https://doi.org/10.1038/s41598-023-46175-z,"Both arms, 50 participants",1,1,0,MI after PCI
+F,R04602,2022,10.0,24.3,mL/kg/min,10月,VO₂max (mL/kg/min),https://doi.org/10.1002/clc.23757,56.2,8.5,https://doi.org/10.1002/clc.23757,"Baseline table, 59 participants",0,0,0,Low-risk ACS
+F,R05724,2024,1.379876796714579,,mL/kg/min,6周,VO₂max (mL/kg/min),https://doi.org/10.3390/life14091122,57,6.3,https://doi.org/10.3390/life14091122,All 48 enrolled participants,1,0,0,MI
+F,X06,2026,5.519507186858316,24.65,mL/kg/min,24周,VO₂max (mL/kg/min),https://doi.org/10.2196/66074,,,,,0,0,0,ACS subgroup

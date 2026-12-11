@@ -1,0 +1,111 @@
+﻿分图,试验 ID,所评结果,1.1,1.2,1.3,2.1,2.2,2.3,2.4,2.5,2.6,2.7,3.1,3.2,3.3,3.4,4.1,4.2,4.3,4.4,4.5,5.1,5.2,5.3,算法 D1,算法 D2,算法 D3,算法 D4,算法 D5,与逐项判定一致,复核定位
+A,N01,18月 · MacNew Physical · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,主要及配套报告的流程、活动子样本与论文附录 / 博士论文附录8H、8I（印刷页186–187）
+A,N02,9月 · MacNew总分 · 变化差,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,随机组摘要
+A,N04,12周 · 20项生活质量问卷 · 变化差，P反推SE,NI,NI,NI,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,结果中的退出原因与各终点完成者 / 统计方法及结果 QOL
+A,N05,3月 · EQ-5D-5L效用 · 末值＋组间差,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,PN,NI,L,L,S,S,S,一致,图1、表2及表下注释 / 表2
+A,N06,12月 · SF-12 PCS · 组间差,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,结果
+A,N07,6月 · SF-36 PCS · 变化,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,表3
+A,N08,6月 · SF-36 Physical component summary · 末值＋组间差,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,配套报告访谈、统计与留存比较 / 表2
+A,N09,8月 · EQ-5D效用指数 · 随访末值，未调整组间均差,PY,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,研究者本次更正表。主文图1核对人数，Olomu 2012表4A核对合并结果。
+A,N10,6月 · MacNew 总分 · 四分位数估算均值和SD,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,图4及正文
+A,N11,访视2（约12月） · SF-36 Physical functioning · 末值,PY,NI,NI,NI,NI,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,结果的受试者去向、表3及局限性 / 表3
+A,N12,12周 · MIDAS 身体活动 · 末值 / SD,PY,Y,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,表2，PDF第9页
+A,N13,干预结束后3周（约第6周） · 生活质量指数 · 末值,Y,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,S,L,L,S,S,一致,表3
+A,N14,6月 · MIDAS 总分 · 末值 / SD,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表3，PDF第8–9页，样本见第2页
+A,N15,3月 · SF-36 原报综合分 · 末值,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,图2图注及表1
+A,N19,8周 · SF-12 PCS · 模型均值＋d,Y,Y,PN,Y,Y,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,NI,NI,L,S,S,S,S,一致,受试者流程、缺失数据分析及表2 / 表2估计边际均值及组间d
+A,N20,60天 · EQ-5D-5L指数 · 调整差,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,表5
+A,N21,12月 · EQ-VAS · 模型变化差,PY,Y,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,一年报告摘要及原表
+A,N22,12月 · Seattle Angina Questionnaire-7 · 调整差,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,方案和正式报告的次要结局及多重插补 / 次要结局表
+A,N23,12月 · EQ-5D-5L VAS · 末值,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,生活质量段及随访流程
+A,N24,3月 · SF-12原报平均分 · 末值,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,分组、基线、失访段落及表3 / 表3
+A,N25,18月 · EQ-VAS · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,随访表
+A,N29,6月 · 15D指数 · 末值,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,PN,NI,S,L,L,S,S,一致,运动记录方法、流程图和训练频次结果段 / 表2
+A,N30,12月 · SF-36 GH · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,Y,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,表2
+A,N31,12周 · MIDAS 身体活动 · 图读末值，误差确认为SD,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,第3节，图2 A–G
+A,N32,4周 · 生活质量 躯体 · 末值,Y,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表3
+A,N33,3月 · MIDAS 总分 · 中位数及IQR换算，近似对称分布,Y,NI,PN,PY,PY,PN,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,第2节，表IV
+A,N34,12周 · MacNew Global · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,Y,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,表4
+A,N35,3月 · CQQC总分 · 末值,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,S,S,L,S,S,一致,表6
+A,N36,12周 · SF-36 PCS · 末值,PY,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,运动部分、依从性和不良事件段落 / 补表S3
+A,N37,6月 · WHOQOL-BREF Physical · 末值,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,Y,PY,PN,NI,NI,NI,L,L,L,S,S,一致,分配、方法和局限性 / 表4
+A,N38,3月 · 原报 QOL score · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PN,PN,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,S,L,S,S,一致,表3、4
+A,N39,约1月 · SF-36 GH · 末值,Y,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表1图片
+A,N40,3月 · Quality of life · 末值,PY,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表3
+A,N42,8周 · MacNew原报总分 · 末值,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,S,S,L,S,S,一致,摘要、流程图及表2 / 表2
+A,N43,2月 · 心脏生活质量原报分 · 末值,PY,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表1
+A,N44,6月 · EQ-VAS · 末值,PY,NI,PN,PY,PY,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,分析集定义及图2 / 表II
+A,N45,2月 · MacNew躯体 · 差值方向待核,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表3
+A,R04492,8周 · EQ-5D 原报健康分 · 末值 / SD,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,表1、表2（期刊第437页）及图2
+A,R04602,10月 · EQ-VAS · 四分位数估算均值和SD,Y,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,随访资格、研究流程及补充结果 / 补表3
+A,R04678,24周 · MacNew Global · 末值,PY,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,24周报告及配套报告的死亡和失访表 / 表2、3及流程
+A,R04696,3月 · EQ-VAS · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,图1及图5下方印刷值
+A,R04717,12月 · MacNew 总分 · 分析人数近似,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,第5节，表3
+A,R04775,6月 · SF-12 PCS · ANCOVA调整差,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,PY,PN,PN,L,L,S,S,L,一致,方案统计段与配套长期报告的分配及失访段 / MoodCare 六月报告表4
+A,R05068,6周 · EQ-5D指数 · 调整组间差,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,流程图、未参加原因、次要分析人群 / 表2、3及讨论
+A,R05450,6月 · EQ-5D效用指数 · 末值，共用SD，近似SE,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,第1节，表2、图1
+A,R05582,首期3月 · KCCQ · 组间差,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,S,L,L,S,S,一致,次要结局
+A,R05724,6周 · EQ-5D-5L原报分 · 末值,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PN,NA,NI,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,表2
+A,R05889,3月 · SF-12 PCS · 模型系数,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,表2、3
+A,X02,12月 · QLI 总分 · 按失访人数推算,Y,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表2，人数参见配套论文图1
+A,X03,6月 · 生活质量原报分 · 末值,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表5
+A,X04,干预后 · SF-36原报 总体健康 · 末值,PY,NI,PN,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,NI,PN,PY,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表2
+A,X05,3月 · MLHFQ · 末值,NI,NI,PN,PY,PY,PN,NA,NA,PY,NA,Y,NA,NA,NA,PN,PN,PY,PY,PN,NI,PN,NI,S,L,L,S,S,一致,表1、2
+B,N01,18月 · MVPA占佩戴时间 (%) · 末值＋模型差,Y,Y,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PY,PN,PN,NI,PN,NA,NI,PN,NI,L,S,H,L,S,一致,主要及配套报告的流程、活动子样本与论文附录 / 博士论文表7.2、附录7C（印刷页160）
+B,N05,3月 · IPAQ MET·min/周 · 末值＋组间差,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,PN,NI,L,L,S,S,S,一致,图1、表2及表下注释 / 表2
+B,N06,12月 · 活动量 MET·min/周 · 模型差,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,PY,PN,PN,L,L,S,S,L,一致,随访表
+B,N08,6月 · 活动 Minutes/week · 末值＋组间差,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,PN,NI,L,L,S,S,S,一致,配套报告访谈、统计与留存比较 / 表2
+B,N17,12月全程 · 运动小时/月 · 期间均值差,Y,NI,PN,Y,Y,PN,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,Y,PY,PN,NI,PN,NI,S,L,S,S,S,一致,运动试验的随机、日志与结局定义 / 表2
+B,N18,12月 · 自报活动量，原文 METS/kg/min · 均值及SEM,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,L,L,L,S,S,一致,原报告和 PEDro 26834 / CHOICE 一年报告，摘要 Results
+B,N19,8周 · GLTEQ · 模型均值＋d,Y,Y,PN,Y,Y,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,NI,NI,L,S,S,S,S,一致,受试者流程、缺失数据分析及表2 / 表2估计边际均值及组间d
+B,N23,12月 · IPAQ 闲暇中高强度活动 · 箱图换算 / 由分位数估计的SD,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,补图1–2和图注。表1、结果
+B,N26,12周 · 体力活动评分 · 组间差,PY,PY,PN,PY,PY,NI,NA,NA,PY,NA,NI,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,摘要及两份综述所列样本和随机化方法 / 摘要
+B,N27,起始后3月 · 生活方式量表活动域 · 末值,Y,PY,PN,PY,PY,NI,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,PN,NI,L,S,L,S,S,一致,表3、4
+B,N28,6月 · 中等强度活动 分钟/周 · 组间差,Y,NI,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,S,L,S,S,S,一致,正文，附表S3
+B,N29,6月全程 · 有氧训练次数/周 · 周平均,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PY,NA,NA,NA,NI,PN,NI,S,L,L,H,S,一致,运动记录方法、流程图和训练频次结果段 / 正文p4
+B,N35,3月 · Freiburg问卷 MET · 末值,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,PY,PY,PN,NI,NI,NI,S,S,L,S,S,一致,图2及结果
+B,N44,6月 · 每周运动时长 (分钟/周) · 中位变化之差，按均差近似,PY,NI,PN,PY,PY,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,分析集定义及图2 / 第7节，表II及正文
+B,R04602,10月 · IPAQ MET·min/周 · 四分位数估算均值和SD,Y,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PY,PN,PN,PY,PY,PN,NI,NI,NI,L,S,H,S,S,一致,随访资格、研究流程及补充结果 / 补表3
+B,R04678,24周 · MET·min/周 · 末值,PY,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,24周报告及配套报告的死亡和失访表 / 活动论文表I、图1a
+B,R04717,12月 · 步数，步/日 · 分析人数近似,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PN,NA,NI,NI,NI,L,L,S,L,S,一致,第5节，表2
+B,R04960,12月 · 计步器7日距离 · 插补后末值 / SD,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PN,NA,NI,NI,NI,L,L,S,L,S,一致,表2（第165页）、方法和附录B
+B,R05005,4–6月 · 活动≥30分钟的天数（天/周） · 较基线的平均变化,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,NI,PN,NI,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,L,S,S,S,一致,第4节，正文活动与锻炼结果
+B,R05490,文称6月 · IPAQ MET·min/周 · 末值,Y,Y,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PY,PY,PN,NI,NI,NI,L,S,S,S,S,一致,表3
+B,R05649,24周 · 步/天 · 末值,Y,PY,PN,PY,PY,NI,NA,NA,NI,PN,N,PN,PY,PY,PN,PN,PN,NA,NA,NI,PN,NI,L,S,H,L,S,一致,原文图1及设备与心肺运动测试方法 / 活动结果表
+B,X02,12月 · 每日步数 · 末值 / SD,Y,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PN,NA,NI,NI,NI,S,S,S,L,S,一致,表3、图1
+C,IR1,8周 · 运动代谢当量 MET · 末值，合并男女 / SD,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,NI,NI,PY,PN,NI,PN,NI,S,S,S,S,S,一致,参与者流程、运动测量和分组结果 / Dehghani 流程图及原分性别表，旧多组重建表
+C,N03,26周 · 运动能力 (MET) · 末值,PY,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PY,PN,PN,NI,PY,PN,NI,PN,NI,S,S,H,S,S,一致,运动测试方法及表1心脏事件与退出 / 表1完成者及摘要26周，三对照合成
+C,N04,12周 · 运动能力 (MET) · 末值,NI,NI,NI,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PY,PN,PN,NI,PY,PN,NI,PN,NI,S,L,H,S,S,一致,结果中的退出原因与各终点完成者 / 结果及随访流程
+C,N16,6月 · 运动能力 (MET) · 均值和95% CI,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,PN,NI,L,L,S,S,S,一致,p724 统计方法，p725 Exercise Training，摘要
+C,N17,12月 · 运动能力 (MET) · 末值＋组间差,Y,NI,PN,Y,Y,PN,NA,NA,PY,NA,NI,PN,NI,PN,PN,NI,NI,PY,PN,NI,PN,NI,S,L,S,S,S,一致,运动试验的随机、日志与结局定义 / 表2
+C,N29,6月 · 运动能力 (MET) · 末值,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,NI,PY,PN,NI,PN,NI,S,L,L,S,S,一致,运动记录方法、流程图和训练频次结果段 / 表2
+C,N30,12月 · MET（原表标mL/kg/min） · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,Y,NA,NA,NA,NI,NI,PN,NA,NA,NI,NI,NI,L,L,L,S,S,一致,表1
+C,N36,12周 · 运动能力 (MET) · 变化,PY,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,运动部分、依从性和不良事件段落 / 正文变化
+C,R04431,3月 · 运动能力 (MET) · 末值＋组间差,PY,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,L,S,L,S,一致,表1、2
+C,R04602,10月 · 运动能力 (MET) · 末值,Y,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,S,S,L,S,一致,随访资格、研究流程及补充结果 / 表2
+C,R05450,8周 · 运动能力 (MET) · 末值，共用SD，近似SE,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,PN,NI,L,L,S,S,S,一致,第1节，表2、图1
+C,R05724,6周 · 运动能力 (MET) · 末值,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PN,NA,PN,PN,PN,NA,NA,NI,NI,NI,L,L,L,L,S,一致,表2
+C,X01,12周 · 运动能力 (MET) · 末值,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,PN,NI,L,L,S,S,S,一致,心肺运动测试、分配方法及讨论局限性 / 表2、3及流程
+D,N01,18月 · 6MWD (m) · 调整变化差，保留共享对照,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,PN,NI,L,L,S,S,S,一致,主要及配套报告的流程、活动子样本与论文附录 / 表2、3
+D,N24,3月 · 6MWD (m) · 末值,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,NI,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,分组、基线、失访段落及表3 / 表3
+D,N35,3月 · 6MWD (m) · 末值,Y,NI,PN,PY,PY,NI,NA,NA,PY,NA,PY,NA,NA,NA,PN,NI,NI,PY,PN,NI,NI,NI,S,S,L,S,S,一致,结果和图
+D,N37,6月 · 6MWD (m) · 末值,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,Y,PY,PN,NI,NI,NI,L,L,L,S,S,一致,分配、方法和局限性 / 表2
+D,R04492,8周 · 6MWD (m) · 变化,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,PY,PN,PN,L,L,S,L,L,一致,摘要和完成者流程
+D,R04512,3月 · 6MWD (m) · 亚组差,PY,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,NI,NI,L,L,S,L,S,一致,图3 ACS行，表1
+D,R04696,3月 · 6MWD (m) · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,L,L,S,S,S,一致,图1及图4下方印刷值
+D,R04776,6周 · 6MWD (m) · 变化＋组间差,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,NI,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,L,S,L,S,一致,结果事后比较
+D,R05068,6周 · 6MWD (m) · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,L,L,S,S,S,一致,流程图、未参加原因、次要分析人群 / 表2
+D,R05582,首期3月 · 6MWD (m) · 组间差,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,NI,PY,PN,NI,NI,NI,S,L,L,S,S,一致,次要结局
+D,X03,6月 · 6MWD (m) · 末值,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,NI,PN,NI,PN,PN,NI,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表4
+E,BES,12周 · VO₂peak (mL/kg/min) · 末值,NI,NI,NI,NI,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,NI,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表3，相对体重行
+E,N36,12周 · VO₂peak (mL/kg/min) · 变化,PY,NI,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,运动部分、依从性和不良事件段落 / 正文3月变化
+E,N41,3月 · VO₂peak (mL/kg/min) · 末值,PY,NI,NI,PY,PY,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,NI,NI,PY,PN,NI,NI,NI,S,S,S,S,S,一致,表1、3，完成评估者64人
+E,R05582,首期3月 · VO₂peak (mL/kg/min) · 组间差,PY,NI,PN,PY,PY,PN,NA,NA,PY,NA,PY,NA,NA,NA,PN,PN,NI,PY,PN,NI,PN,NI,S,L,L,S,S,一致,图2A和正文
+E,R05649,24周 · VO₂peak (mL/kg/min) · 末值,Y,PY,PN,PY,PY,NI,NA,NA,NI,PN,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,S,S,L,S,一致,原文图1及设备与心肺运动测试方法 / 表2
+E,X01,12周 · VO₂peak (mL/kg/min) · 末值,Y,Y,PN,Y,Y,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,Y,PY,PN,NI,PN,NI,L,L,S,S,S,一致,心肺运动测试、分配方法及讨论局限性 / 表2、3及流程
+F,IR1,8周 · 最大摄氧量 VO₂max · 末值，合并男女 / SD,NI,NI,NI,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,NI,NI,PY,PN,NI,PN,NI,S,S,S,S,S,一致,参与者流程、运动测量和分组结果 / Dehghani 流程图及原分性别表，旧多组重建表
+F,N30,12月 · VO₂max (mL/kg/min) · 末值,Y,Y,PN,PY,PY,PN,NA,NA,PY,NA,Y,NA,NA,NA,PN,PN,PN,NA,NA,NI,PN,NI,L,L,L,L,S,一致,表1
+F,R04431,3月 · VO₂max (mL/kg/min) · 末值＋组间差,PY,Y,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,L,S,L,S,一致,表1、2
+F,R04602,10月 · VO₂max (mL/kg/min) · 末值,Y,PY,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,PN,NI,L,S,S,L,S,一致,随访资格、研究流程及补充结果 / 表2
+F,R05724,6周 · VO₂max (mL/kg/min) · 末值,Y,PY,PN,PY,PY,PN,NA,NA,PY,NA,N,PN,PN,NA,PN,PN,PN,NA,NA,NI,NI,NI,L,L,L,L,S,一致,表2
+F,X06,24周 · VO₂max (mL/kg/min) · 末值＋调整差,Y,Y,PN,PY,PY,NI,NA,NA,PY,NA,N,PN,PY,PN,PN,PN,PN,NA,NA,NI,NI,NI,L,S,S,L,S,一致,作者通信转述，公开表2同值

@@ -1,0 +1,37 @@
+﻿panel,outcome,trials,domain,S,L,H
+A,Quality of life,52,Randomization process,25,27,0
+A,Quality of life,52,Deviations from intended interventions,22,30,0
+A,Quality of life,52,Missing outcome data,39,13,0
+A,Quality of life,52,Measurement of the outcome,52,0,0
+A,Quality of life,52,Selection of the reported result,51,1,0
+A,Quality of life,52,Overall risk of bias,49,0,3
+B,Physical activity,22,Randomization process,7,15,0
+B,Physical activity,22,Deviations from intended interventions,11,11,0
+B,Physical activity,22,Missing outcome data,15,4,3
+B,Physical activity,22,Measurement of the outcome,16,5,1
+B,Physical activity,22,Selection of the reported result,21,1,0
+B,Physical activity,22,Overall risk of bias,16,0,6
+C,Metabolic equivalents,13,Randomization process,6,7,0
+C,Metabolic equivalents,13,Deviations from intended interventions,4,9,0
+C,Metabolic equivalents,13,Missing outcome data,8,3,2
+C,Metabolic equivalents,13,Measurement of the outcome,10,3,0
+C,Metabolic equivalents,13,Selection of the reported result,13,0,0
+C,Metabolic equivalents,13,Overall risk of bias,11,0,2
+D,6-minute walk distance,11,Randomization process,4,7,0
+D,6-minute walk distance,11,Deviations from intended interventions,3,8,0
+D,6-minute walk distance,11,Missing outcome data,8,3,0
+D,6-minute walk distance,11,Measurement of the outcome,8,3,0
+D,6-minute walk distance,11,Selection of the reported result,10,1,0
+D,6-minute walk distance,11,Overall risk of bias,9,0,2
+E,Peak oxygen uptake,6,Randomization process,4,2,0
+E,Peak oxygen uptake,6,Deviations from intended interventions,4,2,0
+E,Peak oxygen uptake,6,Missing outcome data,5,1,0
+E,Peak oxygen uptake,6,Measurement of the outcome,5,1,0
+E,Peak oxygen uptake,6,Selection of the reported result,6,0,0
+E,Peak oxygen uptake,6,Overall risk of bias,6,0,0
+F,Maximal oxygen uptake,6,Randomization process,1,5,0
+F,Maximal oxygen uptake,6,Deviations from intended interventions,3,3,0
+F,Maximal oxygen uptake,6,Missing outcome data,4,2,0
+F,Maximal oxygen uptake,6,Measurement of the outcome,1,5,0
+F,Maximal oxygen uptake,6,Selection of the reported result,6,0,0
+F,Maximal oxygen uptake,6,Overall risk of bias,6,0,0

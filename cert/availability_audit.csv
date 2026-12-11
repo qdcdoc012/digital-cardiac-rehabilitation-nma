@@ -1,0 +1,427 @@
+trial,outcome,availability
+X06,QoL,no eligible continuous result in synthesis
+X06,PA,no eligible continuous result in synthesis
+X06,MET,no eligible continuous result in synthesis
+X06,6MWD,no eligible continuous result in synthesis
+X06,VO2peak,no eligible continuous result in synthesis
+X06,VO2max,continuous
+X01,QoL,no eligible continuous result in synthesis
+X01,PA,no eligible continuous result in synthesis
+X01,MET,continuous
+X01,6MWD,no eligible continuous result in synthesis
+X01,VO2peak,continuous
+X01,VO2max,no eligible continuous result in synthesis
+X02,QoL,continuous
+X02,PA,continuous
+X02,MET,no eligible continuous result in synthesis
+X02,6MWD,no eligible continuous result in synthesis
+X02,VO2peak,no eligible continuous result in synthesis
+X02,VO2max,no eligible continuous result in synthesis
+X03,QoL,continuous
+X03,PA,no eligible continuous result in synthesis
+X03,MET,no eligible continuous result in synthesis
+X03,6MWD,continuous
+X03,VO2peak,no eligible continuous result in synthesis
+X03,VO2max,no eligible continuous result in synthesis
+X04,QoL,continuous
+X04,PA,no eligible continuous result in synthesis
+X04,MET,no eligible continuous result in synthesis
+X04,6MWD,no eligible continuous result in synthesis
+X04,VO2peak,no eligible continuous result in synthesis
+X04,VO2max,no eligible continuous result in synthesis
+X05,QoL,continuous
+X05,PA,no eligible continuous result in synthesis
+X05,MET,no eligible continuous result in synthesis
+X05,6MWD,no eligible continuous result in synthesis
+X05,VO2peak,no eligible continuous result in synthesis
+X05,VO2max,no eligible continuous result in synthesis
+N01,QoL,continuous
+N01,PA,continuous
+N01,MET,no eligible continuous result in synthesis
+N01,6MWD,continuous
+N01,VO2peak,no eligible continuous result in synthesis
+N01,VO2max,no eligible continuous result in synthesis
+BES,QoL,no eligible continuous result in synthesis
+BES,PA,no eligible continuous result in synthesis
+BES,MET,no eligible continuous result in synthesis
+BES,6MWD,no eligible continuous result in synthesis
+BES,VO2peak,continuous
+BES,VO2max,no eligible continuous result in synthesis
+IR1,QoL,no eligible continuous result in synthesis
+IR1,PA,no eligible continuous result in synthesis
+IR1,MET,continuous
+IR1,6MWD,no eligible continuous result in synthesis
+IR1,VO2peak,no eligible continuous result in synthesis
+IR1,VO2max,continuous
+N02,QoL,continuous
+N02,PA,no eligible continuous result in synthesis
+N02,MET,no eligible continuous result in synthesis
+N02,6MWD,no eligible continuous result in synthesis
+N02,VO2peak,no eligible continuous result in synthesis
+N02,VO2max,no eligible continuous result in synthesis
+N03,QoL,no eligible continuous result in synthesis
+N03,PA,no eligible continuous result in synthesis
+N03,MET,continuous
+N03,6MWD,no eligible continuous result in synthesis
+N03,VO2peak,no eligible continuous result in synthesis
+N03,VO2max,no eligible continuous result in synthesis
+N04,QoL,continuous
+N04,PA,no eligible continuous result in synthesis
+N04,MET,continuous
+N04,6MWD,no eligible continuous result in synthesis
+N04,VO2peak,no eligible continuous result in synthesis
+N04,VO2max,no eligible continuous result in synthesis
+N05,QoL,continuous
+N05,PA,continuous
+N05,MET,no eligible continuous result in synthesis
+N05,6MWD,no eligible continuous result in synthesis
+N05,VO2peak,no eligible continuous result in synthesis
+N05,VO2max,no eligible continuous result in synthesis
+N06,QoL,continuous
+N06,PA,continuous
+N06,MET,no eligible continuous result in synthesis
+N06,6MWD,no eligible continuous result in synthesis
+N06,VO2peak,no eligible continuous result in synthesis
+N06,VO2max,no eligible continuous result in synthesis
+N07,QoL,continuous
+N07,PA,binary
+N07,MET,no eligible continuous result in synthesis
+N07,6MWD,no eligible continuous result in synthesis
+N07,VO2peak,no eligible continuous result in synthesis
+N07,VO2max,no eligible continuous result in synthesis
+N08,QoL,continuous
+N08,PA,continuous
+N08,MET,no eligible continuous result in synthesis
+N08,6MWD,no eligible continuous result in synthesis
+N08,VO2peak,no eligible continuous result in synthesis
+N08,VO2max,no eligible continuous result in synthesis
+N09,QoL,continuous
+N09,PA,binary
+N09,MET,no eligible continuous result in synthesis
+N09,6MWD,no eligible continuous result in synthesis
+N09,VO2peak,no eligible continuous result in synthesis
+N09,VO2max,no eligible continuous result in synthesis
+N10,QoL,continuous
+N10,PA,no eligible continuous result in synthesis
+N10,MET,no eligible continuous result in synthesis
+N10,6MWD,no eligible continuous result in synthesis
+N10,VO2peak,no eligible continuous result in synthesis
+N10,VO2max,no eligible continuous result in synthesis
+N11,QoL,continuous
+N11,PA,binary
+N11,MET,no eligible continuous result in synthesis
+N11,6MWD,no eligible continuous result in synthesis
+N11,VO2peak,no eligible continuous result in synthesis
+N11,VO2max,no eligible continuous result in synthesis
+N12,QoL,continuous
+N12,PA,binary
+N12,MET,no eligible continuous result in synthesis
+N12,6MWD,no eligible continuous result in synthesis
+N12,VO2peak,no eligible continuous result in synthesis
+N12,VO2max,no eligible continuous result in synthesis
+N13,QoL,continuous
+N13,PA,no eligible continuous result in synthesis
+N13,MET,no eligible continuous result in synthesis
+N13,6MWD,no eligible continuous result in synthesis
+N13,VO2peak,no eligible continuous result in synthesis
+N13,VO2max,no eligible continuous result in synthesis
+N14,QoL,continuous
+N14,PA,binary
+N14,MET,no eligible continuous result in synthesis
+N14,6MWD,no eligible continuous result in synthesis
+N14,VO2peak,no eligible continuous result in synthesis
+N14,VO2max,no eligible continuous result in synthesis
+N15,QoL,continuous
+N15,PA,no eligible continuous result in synthesis
+N15,MET,no eligible continuous result in synthesis
+N15,6MWD,no eligible continuous result in synthesis
+N15,VO2peak,no eligible continuous result in synthesis
+N15,VO2max,no eligible continuous result in synthesis
+N16,QoL,no eligible continuous result in synthesis
+N16,PA,no eligible continuous result in synthesis
+N16,MET,continuous
+N16,6MWD,no eligible continuous result in synthesis
+N16,VO2peak,no eligible continuous result in synthesis
+N16,VO2max,no eligible continuous result in synthesis
+N17,QoL,no eligible continuous result in synthesis
+N17,PA,continuous
+N17,MET,continuous
+N17,6MWD,no eligible continuous result in synthesis
+N17,VO2peak,no eligible continuous result in synthesis
+N17,VO2max,no eligible continuous result in synthesis
+N18,QoL,no eligible continuous result in synthesis
+N18,PA,continuous
+N18,MET,no eligible continuous result in synthesis
+N18,6MWD,no eligible continuous result in synthesis
+N18,VO2peak,no eligible continuous result in synthesis
+N18,VO2max,no eligible continuous result in synthesis
+N19,QoL,continuous
+N19,PA,continuous
+N19,MET,no eligible continuous result in synthesis
+N19,6MWD,no eligible continuous result in synthesis
+N19,VO2peak,no eligible continuous result in synthesis
+N19,VO2max,no eligible continuous result in synthesis
+N20,QoL,continuous
+N20,PA,no eligible continuous result in synthesis
+N20,MET,no eligible continuous result in synthesis
+N20,6MWD,no eligible continuous result in synthesis
+N20,VO2peak,no eligible continuous result in synthesis
+N20,VO2max,no eligible continuous result in synthesis
+N21,QoL,continuous
+N21,PA,no eligible continuous result in synthesis
+N21,MET,no eligible continuous result in synthesis
+N21,6MWD,no eligible continuous result in synthesis
+N21,VO2peak,no eligible continuous result in synthesis
+N21,VO2max,no eligible continuous result in synthesis
+N22,QoL,continuous
+N22,PA,no eligible continuous result in synthesis
+N22,MET,no eligible continuous result in synthesis
+N22,6MWD,no eligible continuous result in synthesis
+N22,VO2peak,no eligible continuous result in synthesis
+N22,VO2max,no eligible continuous result in synthesis
+N23,QoL,continuous
+N23,PA,continuous
+N23,MET,no eligible continuous result in synthesis
+N23,6MWD,no eligible continuous result in synthesis
+N23,VO2peak,no eligible continuous result in synthesis
+N23,VO2max,no eligible continuous result in synthesis
+N24,QoL,continuous
+N24,PA,binary
+N24,MET,no eligible continuous result in synthesis
+N24,6MWD,continuous
+N24,VO2peak,no eligible continuous result in synthesis
+N24,VO2max,no eligible continuous result in synthesis
+N25,QoL,continuous
+N25,PA,no eligible continuous result in synthesis
+N25,MET,no eligible continuous result in synthesis
+N25,6MWD,no eligible continuous result in synthesis
+N25,VO2peak,no eligible continuous result in synthesis
+N25,VO2max,no eligible continuous result in synthesis
+N26,QoL,no eligible continuous result in synthesis
+N26,PA,continuous
+N26,MET,no eligible continuous result in synthesis
+N26,6MWD,no eligible continuous result in synthesis
+N26,VO2peak,no eligible continuous result in synthesis
+N26,VO2max,no eligible continuous result in synthesis
+N27,QoL,no eligible continuous result in synthesis
+N27,PA,continuous
+N27,MET,no eligible continuous result in synthesis
+N27,6MWD,no eligible continuous result in synthesis
+N27,VO2peak,no eligible continuous result in synthesis
+N27,VO2max,no eligible continuous result in synthesis
+N28,QoL,no eligible continuous result in synthesis
+N28,PA,continuous
+N28,MET,no eligible continuous result in synthesis
+N28,6MWD,no eligible continuous result in synthesis
+N28,VO2peak,no eligible continuous result in synthesis
+N28,VO2max,no eligible continuous result in synthesis
+N29,QoL,continuous
+N29,PA,continuous
+N29,MET,continuous
+N29,6MWD,no eligible continuous result in synthesis
+N29,VO2peak,no eligible continuous result in synthesis
+N29,VO2max,no eligible continuous result in synthesis
+N30,QoL,continuous
+N30,PA,no eligible continuous result in synthesis
+N30,MET,continuous
+N30,6MWD,no eligible continuous result in synthesis
+N30,VO2peak,no eligible continuous result in synthesis
+N30,VO2max,continuous
+N31,QoL,continuous
+N31,PA,no eligible continuous result in synthesis
+N31,MET,no eligible continuous result in synthesis
+N31,6MWD,no eligible continuous result in synthesis
+N31,VO2peak,no eligible continuous result in synthesis
+N31,VO2max,no eligible continuous result in synthesis
+N32,QoL,continuous
+N32,PA,no eligible continuous result in synthesis
+N32,MET,no eligible continuous result in synthesis
+N32,6MWD,no eligible continuous result in synthesis
+N32,VO2peak,no eligible continuous result in synthesis
+N32,VO2max,no eligible continuous result in synthesis
+N33,QoL,continuous
+N33,PA,no eligible continuous result in synthesis
+N33,MET,no eligible continuous result in synthesis
+N33,6MWD,no eligible continuous result in synthesis
+N33,VO2peak,no eligible continuous result in synthesis
+N33,VO2max,no eligible continuous result in synthesis
+N34,QoL,continuous
+N34,PA,no eligible continuous result in synthesis
+N34,MET,no eligible continuous result in synthesis
+N34,6MWD,no eligible continuous result in synthesis
+N34,VO2peak,no eligible continuous result in synthesis
+N34,VO2max,no eligible continuous result in synthesis
+N35,QoL,continuous
+N35,PA,continuous
+N35,MET,no eligible continuous result in synthesis
+N35,6MWD,continuous
+N35,VO2peak,no eligible continuous result in synthesis
+N35,VO2max,no eligible continuous result in synthesis
+N36,QoL,continuous
+N36,PA,no eligible continuous result in synthesis
+N36,MET,continuous
+N36,6MWD,no eligible continuous result in synthesis
+N36,VO2peak,continuous
+N36,VO2max,no eligible continuous result in synthesis
+N37,QoL,continuous
+N37,PA,no eligible continuous result in synthesis
+N37,MET,no eligible continuous result in synthesis
+N37,6MWD,continuous
+N37,VO2peak,no eligible continuous result in synthesis
+N37,VO2max,no eligible continuous result in synthesis
+N38,QoL,continuous
+N38,PA,no eligible continuous result in synthesis
+N38,MET,no eligible continuous result in synthesis
+N38,6MWD,no eligible continuous result in synthesis
+N38,VO2peak,no eligible continuous result in synthesis
+N38,VO2max,no eligible continuous result in synthesis
+N39,QoL,continuous
+N39,PA,no eligible continuous result in synthesis
+N39,MET,no eligible continuous result in synthesis
+N39,6MWD,no eligible continuous result in synthesis
+N39,VO2peak,no eligible continuous result in synthesis
+N39,VO2max,no eligible continuous result in synthesis
+N40,QoL,continuous
+N40,PA,no eligible continuous result in synthesis
+N40,MET,no eligible continuous result in synthesis
+N40,6MWD,no eligible continuous result in synthesis
+N40,VO2peak,no eligible continuous result in synthesis
+N40,VO2max,no eligible continuous result in synthesis
+N41,QoL,no eligible continuous result in synthesis
+N41,PA,no eligible continuous result in synthesis
+N41,MET,no eligible continuous result in synthesis
+N41,6MWD,no eligible continuous result in synthesis
+N41,VO2peak,continuous
+N41,VO2max,no eligible continuous result in synthesis
+N42,QoL,continuous
+N42,PA,no eligible continuous result in synthesis
+N42,MET,no eligible continuous result in synthesis
+N42,6MWD,no eligible continuous result in synthesis
+N42,VO2peak,no eligible continuous result in synthesis
+N42,VO2max,no eligible continuous result in synthesis
+N43,QoL,continuous
+N43,PA,no eligible continuous result in synthesis
+N43,MET,no eligible continuous result in synthesis
+N43,6MWD,no eligible continuous result in synthesis
+N43,VO2peak,no eligible continuous result in synthesis
+N43,VO2max,no eligible continuous result in synthesis
+N44,QoL,continuous
+N44,PA,continuous
+N44,MET,no eligible continuous result in synthesis
+N44,6MWD,no eligible continuous result in synthesis
+N44,VO2peak,no eligible continuous result in synthesis
+N44,VO2max,no eligible continuous result in synthesis
+N45,QoL,continuous
+N45,PA,no eligible continuous result in synthesis
+N45,MET,no eligible continuous result in synthesis
+N45,6MWD,no eligible continuous result in synthesis
+N45,VO2peak,no eligible continuous result in synthesis
+N45,VO2max,no eligible continuous result in synthesis
+R04431,QoL,no eligible continuous result in synthesis
+R04431,PA,no eligible continuous result in synthesis
+R04431,MET,continuous
+R04431,6MWD,no eligible continuous result in synthesis
+R04431,VO2peak,no eligible continuous result in synthesis
+R04431,VO2max,continuous
+R04492,QoL,continuous
+R04492,PA,no eligible continuous result in synthesis
+R04492,MET,no eligible continuous result in synthesis
+R04492,6MWD,continuous
+R04492,VO2peak,no eligible continuous result in synthesis
+R04492,VO2max,no eligible continuous result in synthesis
+R04512,QoL,no eligible continuous result in synthesis
+R04512,PA,no eligible continuous result in synthesis
+R04512,MET,no eligible continuous result in synthesis
+R04512,6MWD,continuous
+R04512,VO2peak,no eligible continuous result in synthesis
+R04512,VO2max,no eligible continuous result in synthesis
+R04602,QoL,continuous
+R04602,PA,continuous
+R04602,MET,continuous
+R04602,6MWD,no eligible continuous result in synthesis
+R04602,VO2peak,no eligible continuous result in synthesis
+R04602,VO2max,continuous
+R04678,QoL,continuous
+R04678,PA,continuous
+R04678,MET,no eligible continuous result in synthesis
+R04678,6MWD,no eligible continuous result in synthesis
+R04678,VO2peak,no eligible continuous result in synthesis
+R04678,VO2max,no eligible continuous result in synthesis
+R04696,QoL,continuous
+R04696,PA,no eligible continuous result in synthesis
+R04696,MET,no eligible continuous result in synthesis
+R04696,6MWD,continuous
+R04696,VO2peak,no eligible continuous result in synthesis
+R04696,VO2max,no eligible continuous result in synthesis
+R04717,QoL,continuous
+R04717,PA,continuous
+R04717,MET,no eligible continuous result in synthesis
+R04717,6MWD,no eligible continuous result in synthesis
+R04717,VO2peak,no eligible continuous result in synthesis
+R04717,VO2max,no eligible continuous result in synthesis
+R04775,QoL,continuous
+R04775,PA,no eligible continuous result in synthesis
+R04775,MET,no eligible continuous result in synthesis
+R04775,6MWD,no eligible continuous result in synthesis
+R04775,VO2peak,no eligible continuous result in synthesis
+R04775,VO2max,no eligible continuous result in synthesis
+R04776,QoL,no eligible continuous result in synthesis
+R04776,PA,no eligible continuous result in synthesis
+R04776,MET,no eligible continuous result in synthesis
+R04776,6MWD,continuous
+R04776,VO2peak,no eligible continuous result in synthesis
+R04776,VO2max,no eligible continuous result in synthesis
+R04960,QoL,no eligible continuous result in synthesis
+R04960,PA,continuous
+R04960,MET,no eligible continuous result in synthesis
+R04960,6MWD,no eligible continuous result in synthesis
+R04960,VO2peak,no eligible continuous result in synthesis
+R04960,VO2max,no eligible continuous result in synthesis
+R05005,QoL,no eligible continuous result in synthesis
+R05005,PA,continuous
+R05005,MET,no eligible continuous result in synthesis
+R05005,6MWD,no eligible continuous result in synthesis
+R05005,VO2peak,no eligible continuous result in synthesis
+R05005,VO2max,no eligible continuous result in synthesis
+R05068,QoL,continuous
+R05068,PA,no eligible continuous result in synthesis
+R05068,MET,no eligible continuous result in synthesis
+R05068,6MWD,continuous
+R05068,VO2peak,no eligible continuous result in synthesis
+R05068,VO2max,no eligible continuous result in synthesis
+R05450,QoL,continuous
+R05450,PA,descriptive
+R05450,MET,continuous
+R05450,6MWD,no eligible continuous result in synthesis
+R05450,VO2peak,no eligible continuous result in synthesis
+R05450,VO2max,no eligible continuous result in synthesis
+R05490,QoL,no eligible continuous result in synthesis
+R05490,PA,continuous
+R05490,MET,no eligible continuous result in synthesis
+R05490,6MWD,no eligible continuous result in synthesis
+R05490,VO2peak,no eligible continuous result in synthesis
+R05490,VO2max,no eligible continuous result in synthesis
+R05582,QoL,continuous
+R05582,PA,no eligible continuous result in synthesis
+R05582,MET,no eligible continuous result in synthesis
+R05582,6MWD,continuous
+R05582,VO2peak,continuous
+R05582,VO2max,no eligible continuous result in synthesis
+R05649,QoL,no eligible continuous result in synthesis
+R05649,PA,continuous
+R05649,MET,no eligible continuous result in synthesis
+R05649,6MWD,no eligible continuous result in synthesis
+R05649,VO2peak,continuous
+R05649,VO2max,no eligible continuous result in synthesis
+R05724,QoL,continuous
+R05724,PA,no eligible continuous result in synthesis
+R05724,MET,continuous
+R05724,6MWD,no eligible continuous result in synthesis
+R05724,VO2peak,no eligible continuous result in synthesis
+R05724,VO2max,continuous
+R05889,QoL,continuous
+R05889,PA,no eligible continuous result in synthesis
+R05889,MET,no eligible continuous result in synthesis
+R05889,6MWD,no eligible continuous result in synthesis
+R05889,VO2peak,no eligible continuous result in synthesis
+R05889,VO2max,no eligible continuous result in synthesis

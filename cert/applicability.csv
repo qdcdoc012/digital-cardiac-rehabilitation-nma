@@ -1,0 +1,111 @@
+outcome,trial,measure,risk,indirectness,reason,population,group,PCI_explicit
+QoL,N01,MacNew Physical,S,1,Physical or general health domain used for overall quality of life,ACS,ACS,0
+QoL,N02,MacNew总分,S,0,No additional concern,MI,MI,0
+QoL,N04,20项生活质量问卷,S,0,No additional concern,ACS after PCI,ACS,1
+QoL,N05,EQ-5D-5L效用,S,0,No additional concern,ACS,ACS,0
+QoL,N06,SF-12 PCS,S,1,Physical or general health domain used for overall quality of life,ACS,ACS,0
+QoL,N07,SF-36 PCS,S,1,Physical or general health domain used for overall quality of life,MI,MI,0
+QoL,N08,SF-36 Physical component summary,S,1,Physical or general health domain used for overall quality of life,MI,MI,0
+QoL,N09,EQ-5D效用指数,S,0,No additional concern,ACS,ACS,0
+QoL,N10,MacNew 总分,S,0,No additional concern,MI,MI,0
+QoL,N11,SF-36 Physical functioning,H,1,Physical or general health domain used for overall quality of life,ACS,ACS,0
+QoL,N12,MIDAS 身体活动,S,1,Physical or general health domain used for overall quality of life,MI,MI,0
+QoL,N13,生活质量指数,S,0,No additional concern,ACS,ACS,0
+QoL,N14,MIDAS 总分,S,0,No additional concern,MI,MI,0
+QoL,N15,SF-36 原报综合分,S,0,No additional concern,MI after PCI,MI,1
+QoL,N19,SF-12 PCS,S,1,"Restricted population or setting, or broad coronary disease classification. Physical or general health domain used for overall quality of life",ACS with anxiety or depression symptoms,ACS,0
+QoL,N20,EQ-5D-5L指数,S,0,No additional concern,ACS,ACS,0
+QoL,N21,EQ-VAS,S,1,"Restricted population or setting, or broad coronary disease classification","MI, age ≥65 yr",MI,0
+QoL,N22,Seattle Angina Questionnaire-7,S,0,No additional concern,MI,MI,0
+QoL,N23,EQ-5D-5L VAS,S,0,No additional concern,MI,MI,0
+QoL,N24,SF-12原报平均分,S,0,No additional concern,ACS,ACS,0
+QoL,N25,EQ-VAS,S,1,"Restricted population or setting, or broad coronary disease classification",ACS with depressive symptoms,ACS,0
+QoL,N29,15D指数,S,0,No additional concern,ACS after PCI,ACS,1
+QoL,N30,SF-36 GH,S,1,Physical or general health domain used for overall quality of life,MI after PCI,MI,1
+QoL,N31,MIDAS 身体活动,S,1,"Restricted population or setting, or broad coronary disease classification. Physical or general health domain used for overall quality of life",MI with diabetes,MI,0
+QoL,N32,生活质量 躯体,S,1,Physical or general health domain used for overall quality of life,MI after PCI,MI,1
+QoL,N33,MIDAS 总分,S,0,No additional concern,First MI,MI,0
+QoL,N34,MacNew Global,S,0,No additional concern,MI,MI,0
+QoL,N35,CQQC总分,S,0,No additional concern,MI after PCI,MI,1
+QoL,N36,SF-36 PCS,S,1,Physical or general health domain used for overall quality of life,MI after PCI,MI,1
+QoL,N37,WHOQOL-BREF Physical,S,1,Physical or general health domain used for overall quality of life,MI after PCI,MI,1
+QoL,N38,原报 QOL score,S,0,No additional concern,ACS,ACS,0
+QoL,N39,SF-36 GH,S,1,Physical or general health domain used for overall quality of life,ACS,ACS,0
+QoL,N40,Quality of life,S,0,No additional concern,MI,MI,0
+QoL,N42,MacNew原报总分,S,0,No additional concern,MI,MI,0
+QoL,N43,心脏生活质量原报分,S,0,No additional concern,ACS after PCI,ACS,1
+QoL,N44,EQ-VAS,S,0,No additional concern,MI,MI,0
+QoL,N45,MacNew躯体,S,1,Physical or general health domain used for overall quality of life,ACS,ACS,0
+QoL,R04492,EQ-5D 原报健康分,S,0,No additional concern,ACS,ACS,0
+QoL,R04602,EQ-VAS,S,1,"Restricted population or setting, or broad coronary disease classification",Low-risk ACS,ACS,0
+QoL,R04678,MacNew Global,H,0,No additional concern,ACS,ACS,0
+QoL,R04696,EQ-VAS,S,0,No additional concern,ACS after PCI,ACS,1
+QoL,R04717,MacNew 总分,S,1,"Restricted population or setting, or broad coronary disease classification","ACS, no centre-based CR",ACS,0
+QoL,R04775,SF-12 PCS,S,1,"Restricted population or setting, or broad coronary disease classification. Physical or general health domain used for overall quality of life",ACS with low mood,ACS,0
+QoL,R05068,EQ-5D指数,H,0,No additional concern,MI,MI,0
+QoL,R05450,EQ-5D效用指数,S,0,No additional concern,ACS,ACS,0
+QoL,R05582,KCCQ,S,0,No additional concern,MI,MI,0
+QoL,R05724,EQ-5D-5L原报分,S,1,Summed EQ-5D dimension scores used for quality of life,MI,MI,0
+QoL,R05889,SF-12 PCS,S,1,"Restricted population or setting, or broad coronary disease classification. Physical or general health domain used for overall quality of life",MI in intensive care,MI,0
+QoL,X02,QLI 总分,S,0,No additional concern,ACS,ACS,0
+QoL,X03,生活质量原报分,S,0,No additional concern,MI after PCI,MI,1
+QoL,X04,SF-36原报 总体健康,S,1,Physical or general health domain used for overall quality of life,PCI,PCI,1
+QoL,X05,MLHFQ,S,0,No additional concern,MI after PCI,MI,1
+PA,N01,MVPA占佩戴时间 (%),H,0,No additional concern,ACS,ACS,0
+PA,N05,IPAQ MET·min/周,H,0,No additional concern,ACS,ACS,0
+PA,N06,活动量 MET·min/周,S,0,No additional concern,ACS,ACS,0
+PA,N08,活动 Minutes/week,S,0,No additional concern,MI,MI,0
+PA,N17,运动小时/月,S,0,No additional concern,MI,MI,0
+PA,N18,自报活动量，原文 METS/kg/min,S,1,Study-specific physical activity measure,ACS,ACS,0
+PA,N19,GLTEQ,S,1,"Restricted population or setting, or broad coronary disease classification",ACS with anxiety or depression symptoms,ACS,0
+PA,N23,IPAQ 闲暇中高强度活动,S,0,No additional concern,MI,MI,0
+PA,N26,体力活动评分,S,0,No additional concern,First MI,MI,0
+PA,N27,生活方式量表活动域,S,0,No additional concern,ACS,ACS,0
+PA,N28,中等强度活动 分钟/周,S,0,No additional concern,ACS,ACS,0
+PA,N29,有氧训练次数/周,H,0,No additional concern,ACS after PCI,ACS,1
+PA,N35,Freiburg问卷 MET,S,0,No additional concern,MI after PCI,MI,1
+PA,N44,每周运动时长 (分钟/周),S,0,No additional concern,MI,MI,0
+PA,R04602,IPAQ MET·min/周,H,1,"Restricted population or setting, or broad coronary disease classification",Low-risk ACS,ACS,0
+PA,R04678,MET·min/周,H,0,No additional concern,ACS,ACS,0
+PA,R04717,步数，步/日,S,1,"Restricted population or setting, or broad coronary disease classification","ACS, no centre-based CR",ACS,0
+PA,R04960,计步器7日距离,S,1,"Restricted population or setting, or broad coronary disease classification","ACS, no centre-based CR",ACS,0
+PA,R05005,活动≥30分钟的天数（天/周）,S,0,No additional concern,MI,MI,0
+PA,R05490,IPAQ MET·min/周,S,0,No additional concern,MI,MI,0
+PA,R05649,步/天,H,0,No additional concern,MI,MI,0
+PA,X02,每日步数,S,0,No additional concern,ACS,ACS,0
+MET,IR1,运动代谢当量 MET,S,0,No additional concern,MI,MI,0
+MET,N03,运动能力 (MET),H,0,No additional concern,MI,MI,0
+MET,N04,运动能力 (MET),H,0,No additional concern,ACS after PCI,ACS,1
+MET,N16,运动能力 (MET),S,0,No additional concern,MI,MI,0
+MET,N17,运动能力 (MET),S,0,No additional concern,MI,MI,0
+MET,N29,运动能力 (MET),S,0,No additional concern,ACS after PCI,ACS,1
+MET,N30,MET（原表标mL/kg/min）,S,1,Reported exercise capacity analysed in METs after review of the source label,MI after PCI,MI,1
+MET,N36,运动能力 (MET),S,0,No additional concern,MI after PCI,MI,1
+MET,R04431,运动能力 (MET),S,0,No additional concern,MI after PCI,MI,1
+MET,R04602,运动能力 (MET),S,1,"Restricted population or setting, or broad coronary disease classification",Low-risk ACS,ACS,0
+MET,R05450,运动能力 (MET),S,0,No additional concern,ACS,ACS,0
+MET,R05724,运动能力 (MET),S,0,No additional concern,MI,MI,0
+MET,X01,运动能力 (MET),S,0,No additional concern,ACS after revascularisation,ACS,0
+6MWD,N01,6MWD (m),S,0,No additional concern,ACS,ACS,0
+6MWD,N24,6MWD (m),H,0,No additional concern,ACS,ACS,0
+6MWD,N35,6MWD (m),S,0,No additional concern,MI after PCI,MI,1
+6MWD,N37,6MWD (m),S,0,No additional concern,MI after PCI,MI,1
+6MWD,R04492,6MWD (m),S,0,No additional concern,ACS,ACS,0
+6MWD,R04512,6MWD (m),S,1,"Restricted population or setting, or broad coronary disease classification","ACS subgroup, age ≥65 yr",ACS,0
+6MWD,R04696,6MWD (m),S,0,No additional concern,ACS after PCI,ACS,1
+6MWD,R04776,6MWD (m),S,0,No additional concern,MI,MI,0
+6MWD,R05068,6MWD (m),H,0,No additional concern,MI,MI,0
+6MWD,R05582,6MWD (m),S,0,No additional concern,MI,MI,0
+6MWD,X03,6MWD (m),S,0,No additional concern,MI after PCI,MI,1
+VO2peak,BES,VO₂peak (mL/kg/min),S,1,"Restricted population or setting, or broad coronary disease classification",CAD,CAD,0
+VO2peak,N36,VO₂peak (mL/kg/min),S,0,No additional concern,MI after PCI,MI,1
+VO2peak,N41,VO₂peak (mL/kg/min),S,1,"Restricted population or setting, or broad coronary disease classification",CAD,CAD,0
+VO2peak,R05582,VO₂peak (mL/kg/min),S,0,No additional concern,MI,MI,0
+VO2peak,R05649,VO₂peak (mL/kg/min),S,0,No additional concern,MI,MI,0
+VO2peak,X01,VO₂peak (mL/kg/min),S,0,No additional concern,ACS after revascularisation,ACS,0
+VO2max,IR1,最大摄氧量 VO₂max,S,0,No additional concern,MI,MI,0
+VO2max,N30,VO₂max (mL/kg/min),S,0,No additional concern,MI after PCI,MI,1
+VO2max,R04431,VO₂max (mL/kg/min),S,0,No additional concern,MI after PCI,MI,1
+VO2max,R04602,VO₂max (mL/kg/min),S,1,"Restricted population or setting, or broad coronary disease classification",Low-risk ACS,ACS,0
+VO2max,R05724,VO₂max (mL/kg/min),S,0,No additional concern,MI,MI,0
+VO2max,X06,VO₂max (mL/kg/min),S,0,No additional concern,ACS subgroup,ACS,0

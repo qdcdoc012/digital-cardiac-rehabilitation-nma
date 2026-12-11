@@ -1,0 +1,46 @@
+﻿panel,outcome,treatment,Pscore,rank,trials_node,direct_UC
+A,Quality of life,SMT,0.8819750196005288,1,17,16
+A,Quality of life,WRM,0.8377539074554152,2,2,1
+A,Quality of life,WEB,0.7787758075138497,3,4,3
+A,Quality of life,SMS+UC,0.4873987391347868,4,3,3
+A,Quality of life,SMT+UC,0.4563588093584365,5,17,14
+A,Quality of life,WRM+UC,0.45490327569851197,6,4,4
+A,Quality of life,APP+UC,0.4347590986497849,7,8,6
+A,Quality of life,VR+UC,0.25374696655683293,8,1,1
+A,Quality of life,VC,0.23819158615354796,9,1,1
+A,Quality of life,UC,0.17613678987830517,10,48,
+B,Physical activity,SMS+UC,0.7606243807123751,1,4,4
+B,Physical activity,VC,0.7591062125476973,2,1,1
+B,Physical activity,APP,0.6138874805646333,3,1,1
+B,Physical activity,SMT+UC,0.5417696821036897,4,6,5
+B,Physical activity,SMT,0.5273331364798481,5,3,3
+B,Physical activity,WEB+UC,0.5087351706850519,6,1,1
+B,Physical activity,WRM+UC,0.4881484099116124,7,3,3
+B,Physical activity,WEB,0.4162388036529047,8,2,2
+B,Physical activity,APP+UC,0.22764055046545695,9,3,2
+B,Physical activity,UC,0.1565161728767304,10,21,
+C,Metabolic equivalents,APP+UC,0.9774430134138334,1,2,0
+C,Metabolic equivalents,SMT+UC,0.8716009646077646,2,3,1
+C,Metabolic equivalents,WRM+UC,0.5960019353844138,3,4,3
+C,Metabolic equivalents,SMS+UC,0.5182062448309256,4,1,1
+C,Metabolic equivalents,SMT,0.42743196102056685,5,2,2
+C,Metabolic equivalents,WRM,0.3471794268708309,6,3,2
+C,Metabolic equivalents,VC,0.18046401581254837,7,1,1
+C,Metabolic equivalents,UC,0.08167243805911635,8,10,
+D,6-minute walk distance,WRM,0.8686486849068352,1,3,2
+D,6-minute walk distance,SMT,0.6808675006545422,2,4,4
+D,6-minute walk distance,APP+UC,0.6332425008059903,3,1,1
+D,6-minute walk distance,WRM+UC,0.3340735784582227,4,2,2
+D,6-minute walk distance,UC,0.25850663536363727,5,10,
+D,6-minute walk distance,SMT+UC,0.22466109981077245,6,3,2
+E,Peak oxygen uptake,SMT,0.6740707272722275,1,1,1
+E,Peak oxygen uptake,UC,0.5121597346944513,2,5,
+E,Peak oxygen uptake,VC,0.4989839886625133,3,1,1
+E,Peak oxygen uptake,WRM+UC,0.459815213435357,4,2,1
+E,Peak oxygen uptake,SMT+UC,0.44352063516411117,5,1,1
+E,Peak oxygen uptake,WRM,0.4114497007713397,6,2,1
+F,Maximal oxygen uptake,WRM+UC,0.7162604753978754,1,2,2
+F,Maximal oxygen uptake,WRM,0.5830405627882473,2,1,1
+F,Maximal oxygen uptake,APP+UC,0.5442077078187593,3,2,1
+F,Maximal oxygen uptake,SMT+UC,0.5327238965010642,4,2,1
+F,Maximal oxygen uptake,UC,0.12376735749405371,5,5,

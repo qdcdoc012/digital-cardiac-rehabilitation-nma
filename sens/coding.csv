@@ -1,0 +1,144 @@
+trial,arm_id,node,split,split_alt,SC,SC_imbalance,description,source
+X06,X06_1,APP+UC,APP+UC,APP+UC,0,False,常规心血管照护外增加24周SCRAM手机应用、个体运动处方、行为支持和Polar穿戴监测。前12周由运动生理师实时监测和指导，后12周根据上传资料每周电话指导。,https://doi.org/10.2196/66074
+X06,X06_2,UC,UC,UC,0,False,常规心血管照护，包括建议寻求中心心脏康复转介。未假设每人均完成中心课程。,https://doi.org/10.2196/66074
+X01,X01_1,WRM+UC,WRM+UC,WRM+UC,1,True,两组同类居家方案，另每周一次到院接受监督运动与处方调整。,https://doi.org/10.3389/fcvm.2023.1120665
+X01,X01_2,WRM,WRM,WRM,0,True,居家运动、手环记录心率并上传、微信答疑、视频示范和日志反馈。,https://doi.org/10.3389/fcvm.2023.1120665
+X02,X02_1,WRM+UC,WRM+UC,WRM+UC,0,False,保留常规医疗随访，计步器自我监测配合专科护士6次咨询、活动目标和反馈。,https://doi.org/10.1016/j.cjca.2011.09.020
+X02,X02_2,UC,UC,UC,0,False,常规出院活动、饮食与用药建议及医疗随访，可另行参加中心康复。,https://doi.org/10.1016/j.cjca.2011.09.020
+X03,X03_1,WRM,WRM,WRM,0,True,远程居家步行。应用或手环监测运动心率，结合微信团队、每日记录、自觉用力程度和医师调强度。,https://doi.org/10.1155/2022/4634769
+X03,X03_2,SMT+UC,TEL+UC,TEL+UC,1,True,传统门诊康复。护士每周电话询问服药、运动和不适，转报医师。,https://doi.org/10.1155/2022/4634769
+X04,X04_1,WEB,WEB,WEB,0,False,住院护理后经互联网小程序平台建档、推送个体化教育，在线答疑并提醒复诊。,https://doi.org/10.1097/MD.0000000000042778
+X04,X04_2,SMT,TEL,TEL,0,False,住院常规宣教和手册。出院后1周及1、3、6个月护士定期电话询问、答疑和健康教育。,https://doi.org/10.1097/MD.0000000000042778
+X05,X05_1,SMT+UC,MSG+UC,MSG+UC,0,False,常规护理加多模块延续服务，包括微信、QQ心理评估与反馈、康复群视频教育、运动饮食指导及答疑。,https://doi.org/10.1186/s13019-026-04432-y
+X05,X05_2,UC,UC,UC,0,False,常规心内科护理、监测、饮食建议和出院前面授。,https://doi.org/10.1186/s13019-026-04432-y
+N01,N01_1,SMT+UC,TEL+UC,TEL+UC,1,False,标准中心康复后延伸人工电话生活方式指导。,https://doi.org/10.1177/0269215519842216
+N01,N01_2,UC,UC,UC,1,False,标准中心康复，包括监督运动和教育。,https://doi.org/10.1177/0269215519842216
+N01,N01_3,WRM+UC,WRM+UC,WRM+UC,1,False,标准中心康复＋计步反馈、活动目标与面授辅导，后续小组随访。,https://doi.org/10.1177/0269215519842216
+BES,BES_1,WRM+UC,WRM+UC,WRM+UC,1,False,在中心训练。另用Polar H10和Kubios晨测心率变异性，根据个人记录动态调整当天强度。,https://doi.org/10.1097/HCR.0000000000001017
+BES,BES_2,UC,UC,UC,1,False,同样晨测心率变异性，运动中也用胸带记录心率。在中心按标准方案训练，不依据晨测调整强度。,https://doi.org/10.1097/HCR.0000000000001017
+IR1,IR1_1,WRM+UC,WRM+UC,WRM+UC,0,False,心梗后居家步行，腰佩PA-S20，读数记入纸本，按步数目标逐周递增。,https://doi.org/10.15171/ijbsm.2019.15
+IR1,IR1_2,UC,UC,UC,0,False,常规照护，方法段称类似步行但无计步反馈，另一段称未提供运动教育。,https://doi.org/10.15171/ijbsm.2019.15
+N02,N02_1,SMT,TEL,TEL,0,True,出院首周护士家访，以 Heart Manual 指导6周居家运动、放松和危险因素管理。第2、3、4、6周安排最多4次辅导电话。,https://doi.org/10.1016/j.ijcard.2006.11.018
+N02,N02_2,UC,UC,UC,1,True,医院或社区中心小组运动、教育及多学科康复，通常每周约2小时，持续8–10周。,https://doi.org/10.1016/j.ijcard.2006.11.018
+N03,N03_1,WRM,WRM,WRM,0,False,居家有氧训练，经电话线路传送运动心电，约每周监测2次。,https://doi.org/10.1161/01.CIR.70.4.645
+N03,N03_2,UC,UC,UC,0,False,中心组参加现场小组训练。两支无训练组并为常规照护，一组34人在第3周先做跑台，另一组37人在第26周首次测试。,https://doi.org/10.1161/01.CIR.70.4.645
+N04,N04_1,WRM+UC,WRM+UC,WRM+UC,0,False,居家每周步行4–5次，早期佩戴HeartCall胸部心电设备，手机上传。每周电话咨询，逐渐增加强度。,https://doi.org/10.3346/jkms.2013.28.4.564
+N04,N04_2,UC,UC,UC,0,False,常规药物、饮食管理和自主运动，无同等心电反馈及处方递进督导。,https://doi.org/10.3346/jkms.2013.28.4.564
+N05,N05_1,APP+UC,APP+UC,APP+UC,0,False,常规出院教育外提供虚拟护士引导的手机课程，解释冠心病、治疗、危险因素、复发症状和二级预防。,https://doi.org/10.1093/ehjdh/ztaf036
+N05,N05_2,UC,UC,UC,0,False,常规出院宣教和转介，未分配该程序。两组均可参加康复。,https://doi.org/10.1093/ehjdh/ztaf036
+N06,N06_1,SMS+UC,SMS+UC,SMS+UC,0,False,前6个月每周4条、后6个月每周3条信息，支持用药、活动、饮食及其他二级预防，允许回复或求助。,https://doi.org/10.1161/CIRCULATIONAHA.121.056161
+N06,N06_2,UC,UC,UC,0,False,按当地临床路径随访，无研究系列短信。,https://doi.org/10.1161/CIRCULATIONAHA.121.056161
+N07,N07_1,SMT+UC,TEL+UC,TEL+UC,0,False,护士主动电话随访6个月，前4周每周一次，此后在第6、8、12、24周联系，讨论恢复问题、活动和危险因素。,https://doi.org/10.1111/j.1365-2702.2008.02654.x
+N07,N07_2,UC,UC,UC,0,False,出院后常规医生和基层随访，无项目安排的系列电话。,https://doi.org/10.1111/j.1365-2702.2008.02654.x
+N08,N08_1,SMT,TEL,TEL,0,False,6个月内最多10次、每次约30分钟的个体电话健康指导，配手册。设定运动、饮食等目标并追踪行为。,https://pmc.ncbi.nlm.nih.gov/articles/PMC2689849/
+N08,N08_2,UC,UC,UC,0,False,常规照护、书面心脏健康资料和季度通讯。,https://pmc.ncbi.nlm.nih.gov/articles/PMC2689849/
+N09,N09_1,SMT+UC,TEL+UC,TEL+UC,0,False,在院内质量改进措施基础上，出院后3个月内安排6次健康教练电话，设定并复盘运动、戒烟、饮食和用药目标。,https://doi.org/10.1007/s11606-008-0710-1
+N09,N09_2,UC,UC,UC,0,False,相同院内措施、书面出院计划及常规随访，无该电话课程。,https://doi.org/10.1007/s11606-008-0710-1
+N10,N10_1,APP+UC,APP+UC,APP+UC,0,False,常规随访外使用afterAMI，查看教育资料、记录血压等指标和病历、设置用药及就诊提醒。,https://doi.org/10.3390/life13102015
+N10,N10_2,UC,UC,UC,0,False,常规心梗后管理及当地康复机会。未统一分配同剂量中心监督运动。,https://doi.org/10.3390/life13102015
+N11,N11_1,APP+UC,APP+UC,APP+UC,0,False,Me & My Heart提供用药支持、提醒、个体化反馈及疾病信息。部分两组患者另用电子药盒测依从性。,https://doi.org/10.1007/s10557-022-07331-1
+N11,N11_2,UC,UC,UC,0,False,仅用数据采集版App，未开放治疗支持功能。电子测量本身不单设干预。,https://doi.org/10.1007/s10557-022-07331-1
+N12,N12_1,SMT+UC,TEL+UC,TEL+UC,0,False,以Roy适应模式组织出院前教育，出院后再进行3次电话指导，围绕自我照护、应对和生活方式调整。,https://pubmed.ncbi.nlm.nih.gov/31769891/
+N12,N12_2,UC,UC,UC,0,False,常规照护，无上述结构化教育及电话组合。,https://pubmed.ncbi.nlm.nih.gov/31769891/
+N13,N13_1,SMT,MSG,MSG,0,False,3周内经WhatsApp异步提供6次自助课程，涵盖认知调整、情绪、睡眠、韧性和自我护理，可联系研究人员答疑。,https://link.springer.com/article/10.1186/s12872-025-05060-5
+N13,N13_2,UC,UC,UC,0,False,常规医生检查与医护宣教。,https://link.springer.com/article/10.1186/s12872-025-05060-5
+N14,N14_1,APP+UC,APP+UC,APP+UC,0,False,出院教育和手册外增加手机应用，提供出院后治疗、生活方式及自我管理支持。,https://pubmed.ncbi.nlm.nih.gov/42405812/
+N14,N14_2,UC,UC,UC,0,False,相同出院宣教及纸质心梗患者手册。,https://pubmed.ncbi.nlm.nih.gov/42405812/
+N15,N15_1,SMT,MSG,MSG,0,False,微信群内医护答疑，每两周视频授课，患者每日打卡、记录服药及血压心率，另加延续护理。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8648441/
+N15,N15_2,UC,UC,UC,0,False,常规宣教，每两周电话询问用药和病情，每月至少复诊一次。按一般随访暂归UC。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8648441/
+N16,N16_1,SMT,TEL,TEL,0,False,护士住院期启动二级预防，出院后以人工电话、邮寄资料指导训练、戒烟和血脂管理。,https://pubmed.ncbi.nlm.nih.gov/8147544/
+N16,N16_2,UC,UC,UC,0,False,常规医疗及危险因素建议。,https://pubmed.ncbi.nlm.nih.gov/8147544/
+N17,N17_1,SMS+UC,SMS+UC,SMS+UC,1,False,共同康复外每日4条运动提醒短信。,https://mhealth.jmir.org/2017/8/e110/
+N17,N17_2,UC,UC,UC,1,False,两组前3个月均接受门诊教育及每周2次现场监督，之后居家。对照归C。,https://mhealth.jmir.org/2017/8/e110/
+N18,N18_1,SMT+UC,TEL+UC,TEL+UC,0,False,未参加常规中心康复者接受门诊协商、目标制定和3个月电话指导。,https://pubmed.ncbi.nlm.nih.gov/20444512/
+N18,N18_2,UC,UC,UC,0,False,同样未参加中心康复者接受常规管理。排除64人的非随机中心参照组。,https://pubmed.ncbi.nlm.nih.gov/20444512/
+N19,N19_1,WEB,WEB,WEB,0,False,心梗或不稳定心绞痛后24个月内、有焦虑或抑郁症状者接受8周网络认知行为课程及指导。,https://pmc.ncbi.nlm.nih.gov/articles/PMC7235608/
+N19,N19_2,UC,UC,UC,0,False,随机比较期间为等待名单。沿用原表常规照护分组。等待名单，按背景照护归UC。8周后对照不再可比。,https://pmc.ncbi.nlm.nih.gov/articles/PMC7235608/
+N20,N20_1,SMS+UC,SMS+UC,SMS+UC,0,False,常规照护外加60天自动短信，支持出院过渡和自我管理。,https://clinicaltrials.gov/study/NCT02336919
+N20,N20_2,UC,UC,UC,0,False,常规照护。,https://clinicaltrials.gov/study/NCT02336919
+N21,N21_1,SMT+UC,TEL+UC,TEL+UC,0,False,≥65岁心梗后，护士个案管理，含家访与第一年至少每季度电话评估和指导。,https://link.springer.com/article/10.1186/1471-2318-10-29
+N21,N21_2,UC,UC,UC,0,False,当地常规照护。,https://link.springer.com/article/10.1186/1471-2318-10-29
+N22,N22_1,SMT+UC,TEL+UC,TEL+UC,0,False,邮寄材料、自动语音筛查及按需人工电话。受训人员根据障碍提出具体建议，主分析样本中74.5%完成至少一次人工联系，按E编码。,https://www.bmj.com/content/369/bmj.m1731
+N22,N22_2,UC,UC,UC,0,False,仅取常规照护作对照。单纯邮寄臂另记，不重复使用同一对照。,https://www.bmj.com/content/369/bmj.m1731
+N23,N23_1,SMT+UC,TEL+UC,TEL+UC,0,False,心梗后约1个月随机310人。预防助理定期电话干预，结合计步器或追踪器、在线记录、研究中心反馈和危险因素管理，另有面授。约80%使用设备。,https://doi.org/10.1177/2047487318781109
+N23,N23_2,UC,UC,UC,0,False,常规二级预防。,https://doi.org/10.1177/2047487318781109
+N24,N24_1,SMT,TEL,TEL,0,False,80例ACS，52例接受手册、录播示范、社区面授与7次护士电话指导，按个人目标调整。,https://www.scienceopen.com/hosted-document?doi=10.15212%2FCVIA.2017.0004
+N24,N24_2,UC,UC,UC,0,False,28例常规材料、药物和随访。,https://www.scienceopen.com/hosted-document?doi=10.15212%2FCVIA.2017.0004
+N25,N25_1,SMT,MSG,TEL,0,False,200例有抑郁症状的ACS患者，100例接受微信、QQ、邮件、每周人工电话及社区和家庭服务。,https://doi.org/10.3389/fcvm.2026.1700557
+N25,N25_2,UC,UC,UC,0,False,100例常规护理及出院指导。,https://doi.org/10.3389/fcvm.2026.1700557
+N26,N26_1,SMT+UC,TEL+UC,TEL+UC,0,False,124例首次心梗，出院前教育及3次治疗性电话。,https://doi.org/10.1016/j.ijnurstu.2013.10.011
+N26,N26_2,UC,UC,UC,0,False,常规护理。,https://doi.org/10.1016/j.ijnurstu.2013.10.011
+N27,N27_1,SMT+UC,MSG+UC,MSG+UC,0,False,91例ACS，社交消息群发送图文视频并答疑，表2为46人。,https://doi.org/10.4103/jehp.jehp_1457_20
+N27,N27_2,UC,UC,UC,0,False,常规出院教育，表2为45人。,https://doi.org/10.4103/jehp.jehp_1457_20
+N28,N28_1,SMS+UC,SMS+UC,SMS+UC,0,False,180例ACS，90例在常规治疗上增加个性化短信。,https://doi.org/10.36660/ijcs.20200378
+N28,N28_2,UC,UC,UC,0,False,90例常规照护。,https://doi.org/10.36660/ijcs.20200378
+N29,N29_1,APP+UC,APP+UC,APP+UC,0,False,PCI后ACS随机各25人。平板上的虚拟治疗师指导训练并记录运动心率。暂将平板程序按移动应用F处理。,https://doi.org/10.3389/fphys.2024.1319907
+N29,N29_2,SMT+UC,TEL+UC,TEL+UC,0,False,纸质处方和日记，第1、3、5个月电话更新处方，属于E。,https://doi.org/10.3389/fphys.2024.1319907
+N30,N30_1,SMT+UC,MSG+UC,MSG+UC,0,False,AMI后PCI，55人。医院和社区协作，微信持续答疑，Heals同步分发课程，另有社区门诊。,https://doi.org/10.1016/j.ijnss.2025.02.010
+N30,N30_2,UC,UC,UC,0,False,55人，常规居家锻炼与随访。预约提醒不单独编码。,https://doi.org/10.1016/j.ijnss.2025.02.010
+N31,N31_1,SMT,MSG,TEL,1,True,MI合并糖尿病。随机60人，分析55人。电话、家访及微信反馈。第8周起加院内专项运动训练和咨询，通过云平台监测步行，团队据此调整强度。,https://doi.org/10.31083/j.rcm2401031
+N31,N31_2,UC,UC,UC,0,True,随机和分析各60人。每周常规教育与反馈，媒介未明。未见持续中心监督训练。,https://doi.org/10.31083/j.rcm2401031
+N32,N32_1,SMT,MSG,MSG,0,False,AMI后PCI，随机54人。危机干预、面对面心理支持与微信群互动。,https://storage.imrpress.com/imr/journal/HSF/article/518371/1752874222097.pdf
+N32,N32_2,UC,UC,UC,0,False,54人，常规教育和术后电话随访，电话内容未详。,https://storage.imrpress.com/imr/journal/HSF/article/518371/1752874222097.pdf
+N33,N33_1,WEB,WEB,WEB,0,False,首次AMI，60人。结构化网页课程，另由研究者通过人工电话指导运动、饮食、用药至出院后3个月。,https://doi.org/10.29271/jcpsp.2018.12.953
+N33,N33_2,UC,UC,UC,0,False,60人，出院手册和复查。,https://doi.org/10.29271/jcpsp.2018.12.953
+N34,N34_1,SMT+UC,TEL+UC,TEL+UC,0,False,心梗后，6人接受护士教育、手册及每周一次解决行为障碍的电话，持续12周。,https://doi.org/10.1177/17449871231163983
+N34,N34_2,UC,UC,UC,0,False,6人常规护理。,https://doi.org/10.1177/17449871231163983
+N35,N35_1,SMT,MSG,TEL,0,False,AMI后PCI。41人接受知信行教育、每周电话指导、微信、家访等。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/
+N35,N35_2,UC,UC,UC,0,False,35人。术后常规治疗、住院康复教育与活动指导，以及出院和居家指导。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8129220/
+N36,N36_1,SMT,TEL,TEL,0,False,仅取临床随机部分。心梗PCI后按运动试验处方训练，人工电话促进依从，单导联Holter与手册监测。随机35，完成32。,https://doi.org/10.1155/crp/7778063
+N36,N36_2,UC,UC,UC,0,False,常规活动建议，随机35，完成30。,https://doi.org/10.1155/crp/7778063
+N37,N37_1,SMT,TEL,TEL,0,False,AMI后PCI，早期分期活动、每月电话、门诊随访与运动计划调整，157人。,https://doi.org/10.1186/s41043-026-01326-6
+N37,N37_2,UC,UC,UC,0,False,常规较晚活动及教育，157人。事件核查电话不单独编码。,https://doi.org/10.1186/s41043-026-01326-6
+N38,N38_1,SMT,TEL,TEL,0,False,ACS，Roy模式教育及每周支持电话，随机39，分析38。,https://doi.org/10.48305/arya.2025.45561.3089
+N38,N38_2,UC,UC,UC,0,False,常规照护，随机39，分析38。,https://doi.org/10.48305/arya.2025.45561.3089
+N39,N39_1,SMT,TEL,TEL,0,False,ACS，住院康复，出院后第2、3周电话督导答疑，25人。,https://doi.org/10.4103/1735-9066.164504
+N39,N39_2,UC,UC,UC,0,False,常规住院护理，25人。,https://doi.org/10.4103/1735-9066.164504
+N40,N40_1,SMT,TEL,TEL,0,False,MI，BASNEF教育、家属参与及电话答疑，40人。,https://doi.org/10.4103/jehp.jehp_588_21
+N40,N40_2,UC,UC,UC,0,False,常规护理40人。,https://doi.org/10.4103/jehp.jehp_588_21
+N41,N41_1,SMT+UC,TEL+UC,TEL+UC,0,False,每周电话复习康复内容，计步器配纸质日记，未见远程反馈。分析44人。,https://doi.org/10.1016/j.kjms.2016.04.014
+N41,N41_2,UC,UC,UC,0,False,常规复诊调药，分析20人。,https://doi.org/10.1016/j.kjms.2016.04.014
+N42,N42_1,SMT+UC,TEL+UC,TEL+UC,0,False,心梗后，家访教育后第5至8周每周一次指导电话。30人。,https://brieflands.com/journals/msnj/articles/81138
+N42,N42_2,UC,UC,UC,0,False,常规教育，评估结束后发手册。30人。,https://brieflands.com/journals/msnj/articles/81138
+N43,N43_1,SMT,TEL,TEL,0,False,ACS支架术后，强化护理及出院后每周3次电话干预，持续2个月。35人。,https://doi.org/10.1186/s12912-025-02710-z
+N43,N43_2,UC,UC,UC,0,False,病房常规护理、教育及随访。35人。,https://doi.org/10.1186/s12912-025-02710-z
+N44,N44_1,APP+UC,APP+UC,APP+UC,0,False,随机91人。手机端交互程序提供运动、体重、戒烟与用药支持，并按个人记录反馈。作者称为Web-based app。主图暂归F，另按G及剔除复算。,https://doi.org/10.1016/j.ahj.2016.05.005
+N44,N44_2,UC,UC,UC,0,False,随机83人。两组均接受常规心梗后照护，使用电子服药日记并在漏记时收到补录提醒。对照未获二级预防教育模块。暂归UC。,https://doi.org/10.1016/j.ahj.2016.05.005
+N45,N45_1,SMT+UC,TEL+UC,TEL+UC,0,False,原文B组30人。住院教育加出院后8周内10次人工咨询电话。,https://e-journal.gr/en/english-the-effects-of-educational-programs-and-telephone-follow-up-on-the-quality-of-life-qol-and-life-satisfaction-in-patients-with-acute-coronary-syndrome-in-coronary-care-unit-ccu-and-post/
+N45,N45_2,UC,UC,UC,0,False,原文A组30人，接受相同住院教育。原文C组30人无额外干预，仅作替代，不重复计入。,https://e-journal.gr/en/english-the-effects-of-educational-programs-and-telephone-follow-up-on-the-quality-of-life-qol-and-life-satisfaction-in-patients-with-acute-coronary-syndrome-in-coronary-care-unit-ccu-and-post/
+R04431,R04431_1,WRM,WRM,WRM,0,True,出院前安装 Healthy Life Cycle 应用，用蓝牙连接可穿戴心电、血压和血氧监测设备。工作日上、下午各开放一场，患者择一参加。居家训练时通过 5G 平台传送数据，医护远程监督并在运动间检查生理参数。实施与院内组相同的训练内容和剂量。,https://doi.org/10.1038/s41598-023-46175-z
+R04431,R04431_2,UC,UC,UC,1,True,在医院由康复人员现场监督，持续 3 个月，每周 3 次，每次约 50–60 分钟。包括呼吸 10、有氧 15、哑铃 10、八段锦 10、平衡及拉伸 10 分钟。目标约为年龄预测最大心率的 60%，Borg 11–14 分。,https://doi.org/10.1038/s41598-023-46175-z
+R04492,R04492_1,APP+UC,APP+UC,APP+UC,0,False,常规出院安排外使用手机 8 周。加速度计记录活动并反馈目标完成情况，可查看危险因素、拍照记录饮食、核对出院药物。方案计划每周 5 条消息，其中 2 条教育、3 条围绕活动或饮食目标反馈。团队计划在一个工作日内答复提问。,https://doi.org/10.1097/mca.0000000000000938
+R04492,R04492_2,UC,UC,UC,0,False,住院期间心脏科评估，制订出院计划，给全科医生出院信，提供自我管理和胸痛应对计划，并转介常规心脏康复。没有研究手机项目。,https://doi.org/10.1097/mca.0000000000000938
+R04512,R04512_1,WRM+UC,WRM+UC,WRM+UC,0,False,全试验298人，本表只取ACS亚组99人。干预组接受 3 个月移动康复。配 Moving Analytics 平板、Fitbit Inspire 和蓝牙 Omron 血压计。治疗师先面谈，再每周电话查看步数、血压和自觉用力程度，调整运动计划。目标为每周至少 5 天、合计 150 分钟中等强度活动，Borg 11–14 分。,https://doi.org/10.1001/jamanetworkopen.2024.53499
+R04512,R04512_2,UC,UC,UC,0,False,全试验102人，本表只取ACS亚组29人。对照组按原有心脏科路径接受照护，由临床医生决定是否安排传统门诊康复。没有分配上述研究设备和固定远程教练课程。,https://doi.org/10.1001/jamanetworkopen.2024.53499
+R04602,R04602_1,WRM+UC,WRM+UC,WRM+UC,0,True,前两周在医院完成 4 次带教，学习佩戴 Polar H7 并用手机监测走廊步行。居家阶段按 10 个月 App 方案继续训练，每日查看运动任务、记录症状、生命体征及服药情况，获取饮食建议和视频。团队通过网页分级预警，按需联系。,https://doi.org/10.1002/clc.23757
+R04602,R04602_2,UC,UC,UC,1,True,在医院完成 2 个月、16 次监督训练，有氧部分以功率自行车为主。接受同类健康教育及运动指导。两组依据基线运动试验设定强度，目标为储备心率的 60%–80%，Borg 12–14 分，含热身、拉伸及每周两次弹力带抗阻。,https://doi.org/10.1002/clc.23757
+R04678,R04678_1,SMS+UC,SMS+UC,SMS+UC,0,False,住院时接受个体咨询或心理辅导。出院后在常规照护上增加由专用应用发送的每日标准化手机消息，鼓励改善生活方式。配家用测量工具和记录册，随访至 24 周。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9002449/
+R04678,R04678_2,UC,UC,UC,0,False,接受急性冠脉综合征后常规医疗。按同试验临床结局报告，每位参加者都获得电子血压计、体重秤、计步器和记录册。对照未安排 MCard 个体辅导和逐日推送。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9002449/
+R04696,R04696_1,SMT+UC,MSG+UC,MSG+UC,0,False,出院时领取手册并学习动作。之后 3 个月，护士通过公众号每周推送 2–3 篇文章，在群内答疑并组织同伴交流。患者按视频每周练力量 3 次、步行至少 5 次，上传练习视频供医护纠正。,https://doi.org/10.1620/tjem.2023.j064
+R04696,R04696_2,UC,UC,UC,0,False,同样接受出院教育、手册和运动示范。此后 3 个月由医生或护士按需通过电话沟通和反馈。未见固定每周通话次数。,https://doi.org/10.1620/tjem.2023.j064
+R04717,R04717_1,WEB,WEB,WEB,0,False,项目约 6 个月。住院期间由运动专家协助制定计算机个体化活动计划。患者每日在线记录活动，第 2、4、8、14、20 周完成约 10–20 分钟的网络模块并更新计划。教练通过电子邮件鼓励，患者可发邮件提问。,https://doi.org/10.1177/1741826711422988
+R04717,R04717_2,UC,UC,UC,0,False,心脏科医生提供身体活动建议，并发放教育手册。未安排连续网络课程、在线计划更新和教练邮件。,https://doi.org/10.1177/1741826711422988
+R04775,R04775_1,SMT+UC,TEL+UC,TEL+UC,0,False,61 人。由心理专业人员提供电话认知行为治疗，将情绪管理和心血管危险行为改变结合，配合手册。计划基线后两周内开始，6 个月内最多 10 次，每次约 30–40 分钟，前 3 个月较密集，可按需要调整。,https://doi.org/10.1186/1471-2261-11-8
+R04775,R04775_2,UC,UC,UC,0,False,60 人继续由自己的医疗服务提供者诊疗。研究未给对照安排上述系列电话心理治疗。对照自行接受心理咨询或抗抑郁治疗的实际频率未详。,https://doi.org/10.1186/1471-2261-11-8
+R04776,R04776_1,WRM,WRM,WRM,0,True,居家 6 周。约 1 小时入门培训，提供手册、Garmin 手表、患者 App 和医护端。治疗师设定中等强度目标心率，手表同步活动，患者自行补录、在线提问，接收每周教育视频和用药提醒。团队每周审阅记录，电话沟通约 10–15 分钟并调整处方。,https://doi.org/10.1093/eurjcn/zvaf053
+R04776,R04776_2,UC,UC,UC,1,True,参加医院门诊健身房监督式小组康复，每周 3 次，4–6 周内至少完成 12 次。用纸本记录运动，同时可在线学习饮食、用药和压力管理。,https://doi.org/10.1093/eurjcn/zvaf053
+R04960,R04960_1,SMT,TEL,TEL,0,False,69 人。由受训物理治疗师进行一次面谈和 8 次电话咨询，分布在 52 周内。围绕开始并维持身体活动进行动机性辅导。,https://doi.org/10.1177/1741826711400519
+R04960,R04960_2,UC,UC,UC,0,False,72 人。获得如何开始步行训练的书面材料，并由心脏科医生简短建议增加活动。未安排同等频率的动机性访谈。,https://doi.org/10.1177/1741826711400519
+R05005,R05005_1,WEB+UC,WEB+UC,WEB+UC,0,False,在常规康复前 25 周使用 LifePod 网页应用。患者录入饮食、运动、吸烟、体重、心率、血压、症状及用药，对照目标并获得自动鼓励及建议。医护端优先显示胸痛或血压异常者，护士每周查看两次。,https://doi.org/10.2196/25224
+R05005,R05005_2,UC,UC,UC,0,False,同样获邀参加各中心的综合心脏康复，安排 5 次门诊，其中 3 次由护士或医生接诊，2 次由物理治疗师接诊。未提供研究应用及基于该应用的监测。,https://doi.org/10.2196/25224
+R05068,R05068_1,SMT,TEL,TEL,0,True,配手机、血压计和体重秤，先接受约 1 小时设备培训。手机自动记录步数、活动时长和强度，每日记体重、血压、睡眠、压力及其他运动，同步至网页，通过短信和预装音视频学习。以步行为主，多数日中等强度至少 30 分钟。导师先看网页记录，再每周电话约 15 分钟，持续 6 周。,https://doi.org/10.1136/heartjnl-2014-305783
+R05068,R05068_2,UC,UC,UC,1,True,在社区康复中心接受为期 6 周的传统项目。每周参加两次监督运动和约 1 小时教育。运动包括跑台、划船机、弹力带、负重、深蹲及改良俯卧撑等轻至中等强度有氧与力量训练。,https://doi.org/10.1136/heartjnl-2014-305783
+R05450,R05450_1,VC,VC,VC,0,True,8 周共 20 次，通过 Vitalera 进行 4–6 人同步视频课，Fitbit Inspire 2 上传活动及心率。居家有氧循环含原地踏步、慢跑、侧移及抬膝，配合弹力带力量训练。,https://doi.org/10.1093/ehjopen/oeag142
+R05450,R05450_2,UC,UC,UC,1,True,在医院门诊康复单元现场监督，使用跑台、功率自行车和心率胸带，配相同弹力带训练。两组均接受生活方式教育，隔日约 1 小时监督训练，按基线运动试验定强度，抗阻进阶原则相同。,https://doi.org/10.1093/ehjopen/oeag142
+R05490,R05490_1,APP,APP,APP,0,True,8 周手机课程，以文字、音频和视频呈现。第 1 周建立活动意愿，第 2–3 周确认意愿并制定计划，第 3 周起提供个体康复视频。第 4 周学习维持与防止中断，第 5–8 周更新材料并根据反馈调整。另向家属提供支持内容。,https://doi.org/10.1186/s13102-025-01492-w
+R05490,R05490_2,UC,UC,UC,1,True,2023 年 Cochrane 综述在进行中试验表中，按注册号列出的对照计划是 8 周医院常规心脏康复。结果论文的方法段未清楚说明实际参加情况、运动频率、每次时长或是否有电话联系。,https://doi.org/10.1186/s13102-025-01492-w
+R05582,R05582_1,WRM,WRM,WRM,0,False,设备期 3 个月。配智能手表和手机。按 6 分钟步行步数乘 4.5 设每日目标，其中约 25% 为快走。数据自动上传医院系统。若连续 3 天低于目标的 80%，护士打激励电话。,https://doi.org/10.1016/j.mcpdig.2024.06.001
+R05582,R05582_2,UC,UC,UC,0,False,建议期 3 个月。在这一阶段不使用研究手表和手机，建议每周至少 150 分钟中等强度活动。先接受设备者在换期时交回设备。原先建议组则进入设备期。,https://doi.org/10.1016/j.mcpdig.2024.06.001
+R05649,R05649_1,VC,VC,VC,0,True,通过 Zoom 在家同步上课。Withings 可穿戴设备和手机将运动中读数传给指导人员与心脏科医生，患者定期报告用力感，医生还可查看静息数据。两组每周 3 次，摘要称 26 周。,https://doi.org/10.3389/fcvm.2024.1410616
+R05649,R05649_2,UC,UC,UC,1,True,在附近社区健身房，由熟悉心脏康复的体育教师现场监督，执行同样的有氧、抗阻、平衡和柔韧训练。训练中没有与居家组相同的实时血流动力学传输。,https://doi.org/10.3389/fcvm.2024.1410616
+R05724,R05724_1,APP+UC,APP+UC,APP+UC,0,False,6 周居家运动，每周 3 次。通过 Harufit Cardio 接收处方、选择热身、有氧、拉伸和抗阻模式并记录日记。可连接手表，心率超范围时振动。团队可查看后台，每两周按上传记录进行督导。,https://doi.org/10.3390/life14091122
+R05724,R05724_2,SMT+UC,TEL+UC,TEL+UC,0,False,同样居家 6 周、每周 3 次。基线也做运动试验，接受生活方式、危险因素及运动教育，按风险与目标心率取得处方。每两周通过电话询问运动频次、时长、类型及 Borg 用力感。,https://doi.org/10.3390/life14091122
+R05889,R05889_1,VR+UC,VR+UC,VR+UC,0,False,在标准心理支持外，患者坐位或卧床佩戴头显，每天从当日模块选择 1–2 个场景，约 30 分钟，连续 7 天。第 1 天催眠，第 2–3 天正念认知，第 4–5 天音乐，第 6–7 天放松练习。,https://doi.org/10.1136/gpsych-2023-101434
+R05889,R05889_2,UC,UC,UC,0,False,受训护士先用约 10 分钟讲解可能的心理问题及如何求助，之后每天提供 5–10 分钟心理照护，包括语言鼓励、帮助建立信心、熟悉重症监护环境及应对恐惧，持续 1 周。,https://doi.org/10.1136/gpsych-2023-101434
